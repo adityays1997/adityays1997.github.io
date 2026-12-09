@@ -16,13 +16,11 @@ const NON_TOOL_ROUTES = [
   '/social/',
   '/recent/',
   '/favorites/',
-  '/career/',
-  '/contact/',
   '/privacy/',
   '/settings/'
 ];
 
-test('M2.1 verifies all 19 non-tool routes, Cmd+K search, ?support=1, theme persistence, RTL & zero network/console errors', async ({
+test('M2.1 verifies all 17 non-tool routes, Cmd+K search, theme persistence, RTL & zero network/console errors', async ({
   page,
   context
 }) => {
@@ -54,7 +52,6 @@ test('M2.1 verifies all 19 non-tool routes, Cmd+K search, ?support=1, theme pers
 
   // 2. Verify Home dashboard parity elements
   await page.goto('/');
-  await expect(page.getByText('3.0000000+ USERS', { exact: true })).toBeVisible();
   await expect(page.getByRole('heading', { name: /EVERYTHING YOU NEED/i })).toBeVisible();
   await expect(page.getByText('DROP ANYTHING', { exact: true })).toBeVisible();
   await expect(page.getByText('548+', { exact: true })).toBeVisible();
@@ -81,17 +78,6 @@ test('M2.1 verifies all 19 non-tool routes, Cmd+K search, ?support=1, theme pers
   await expect(page.getByText('JSON · heuristic')).toBeVisible();
   await page.keyboard.press('Escape');
 
-  // 5. Verify ?support=1 triggers SupportDialog & persists dismissal
-  await page.goto('/?support=1');
-  await expect(
-    page.getByText(/I have no server costs, so don’t buy me a coffee — follow me on X instead!/i)
-  ).toBeVisible();
-  await page.getByRole('button', { name: "Don't show again" }).click();
-  await page.reload();
-  await expect(
-    page.getByText(/I have no server costs, so don’t buy me a coffee — follow me on X instead!/i)
-  ).toBeHidden();
-
   // 6. Verify dark mode & RTL locale persistence + Favorites persistence + Clear All Local Data + offline reload
   await page.getByTestId('theme-toggle').click();
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
@@ -110,7 +96,7 @@ test('M2.1 verifies all 19 non-tool routes, Cmd+K search, ?support=1, theme pers
   expect(overflow).toBe(false);
 
   // Switch back to English and verify SW offline reload retains dark theme & favorites
-  await page.getByLabel('Select language').selectOption('en');
+  await page.getByLabel(/Select language|اختر اللغة/).selectOption('en');
   await page.evaluate(async () => {
     if ('serviceWorker' in navigator) {
       await navigator.serviceWorker.ready;

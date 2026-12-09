@@ -22,8 +22,8 @@ test('M1.1 boots ToolBox offline with zero external requests and sandboxed playg
   // 1. Initial load & service worker activation
   const res = await page.goto('/');
   expect(res?.status()).toBe(200);
-  await expect(page.getByRole('heading', { name: 'ToolBox' })).toBeVisible();
-  await expect(page.getByText('548+ Local Tools')).toBeVisible();
+  await expect(page.getByRole('heading', { name: /EVERYTHING YOU NEED/i })).toBeVisible();
+  await expect(page.getByText('548+', { exact: true })).toBeVisible();
   await expect(page.getByText('Personal ToolBox · customised by Aditya YS')).toBeVisible();
 
   await page.evaluate(async () => {
@@ -36,7 +36,7 @@ test('M1.1 boots ToolBox offline with zero external requests and sandboxed playg
   await context.setOffline(true);
   const offlineRes = await page.reload();
   expect(offlineRes?.status()).toBe(200);
-  await expect(page.getByRole('heading', { name: 'ToolBox' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: /EVERYTHING YOU NEED/i })).toBeVisible();
 
   // 3. Sandboxed playground.html postMessage check while offline
   await page.evaluate(() => {

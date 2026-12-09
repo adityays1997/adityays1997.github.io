@@ -35,7 +35,7 @@ export function HomePage({
       <section className="grid grid-cols-1 lg:grid-cols-[1.35fr_0.9fr] gap-6 lg:gap-8 items-start">
         {/* Left Hero Column */}
         <div className="space-y-5">
-          {/* Eyebrow + 3.0000000+ USERS badge */}
+          {/* Eyebrow */}
           <div className="flex flex-wrap items-center gap-2.5">
             <span className="inline-flex items-center gap-2 font-mono-jk text-xs font-bold tracking-wider uppercase">
               <span

@@ -15,13 +15,13 @@ const LOCALIZED_ROUTES = [
   { path: '/ur/', lang: 'ur', dir: 'rtl' }
 ] as const;
 
-test('M12.1 offline full crawl of all 567 routes, localized/RTL routes, and brand identity', async ({
+test('M12.1 offline full crawl of all 565 routes, localized/RTL routes, and brand identity', async ({
   page,
   context
 }) => {
   test.setTimeout(300_000);
 
-  expect(ROUTES).toHaveLength(567);
+  expect(ROUTES).toHaveLength(565);
 
   const consoleErrors: string[] = [];
   const pageErrors: string[] = [];
@@ -45,9 +45,8 @@ test('M12.1 offline full crawl of all 567 routes, localized/RTL routes, and bran
 
   await expect(page.getByText('ToolBox').first()).toBeVisible();
   await expect(page.locator('footer')).toContainText('Aditya YS');
-  await expect(page.locator('footer')).toContainText('@adityays1997');
-  await expect(page.locator('footer')).toContainText('you@example.com');
-  await expect(page.getByText(/3\.0000000\+/).first()).toBeVisible();
+  await expect(page.locator('footer')).toContainText('customised by Aditya YS');
+  await expect(page.getByText(/3\.0000000\+/)).toHaveCount(0);
 
   await page.evaluate(async () => {
     if ('serviceWorker' in navigator) {

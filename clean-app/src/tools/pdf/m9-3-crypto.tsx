@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState, type ReactNode } from 'react';
+import { useCallback, useEffect, useState, type ReactNode, useRef } from 'react';
 import {
   Check, Copy, Download, Eraser, Eye, EyeOff, FilePlus2, KeyRound, Lock,
   Minimize2, Paperclip, ShieldAlert, Unlock
@@ -490,15 +490,19 @@ export function PdfAttachmentsTool({ initialFile, onClearInitialFile }: PdfToolP
   const [items, setItems] = useState<PdfAttachmentItem[]>([]);
   const [attachDesc, setAttachDesc] = useState('');
 
+  // Keep the latest callbacks in a ref: depending on the whole `pdf` object (a new object on
+  // every render) made this callback change each render and re-ran the effect below forever.
+  const latest = useRef({ setError: pdf.setError, setStatusText });
+  latest.current = { setError: pdf.setError, setStatusText };
   const refreshAttachments = useCallback(async (bytes: Uint8Array) => {
     try {
       const found = await inspectPdfAttachments(bytes);
       setItems(found);
-      setStatusText(`Found ${found.length} embedded attachment(s)`);
+      latest.current.setStatusText(`Found ${found.length} embedded attachment(s)`);
     } catch (err) {
-      pdf.setError(err instanceof Error ? err.message : 'Unable to inspect attachments.');
+      latest.current.setError(err instanceof Error ? err.message : 'Unable to inspect attachments.');
     }
-  }, [pdf, setStatusText]);
+  }, []);
 
   useEffect(() => {
     setWorkingBytes(pdf.bytes);
