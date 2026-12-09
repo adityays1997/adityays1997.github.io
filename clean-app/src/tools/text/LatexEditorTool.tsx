@@ -14,6 +14,7 @@ import {
   parseTexDiagnostics, renderKatexMath, renderPdfBytesToContainer,
   tokenizeLatexLine, type LatexEngineChoice, type LatexProject
 } from '../../engines/markdown-latex';
+import { MOD_KEY } from '../../utils/platform';
 
 const NOTICE_DISMISS_KEY = 'jk_latex_notice_dismissed';
 const ACTIVE_PROJECT_KEY = 'jk_latex_active_project';
@@ -41,7 +42,7 @@ export default function LatexEditorTool({ initialFile, onClearInitialFile }: Too
   const [autoCompile, setAutoCompile] = useState(false);
   const [zoom, setZoom] = useState(1);
   const [compiling, setCompiling] = useState(false);
-  const [progressMsg, setProgressMsg] = useState('Click Compile or press Ctrl/Cmd+S to typeset PDF locally.');
+  const [progressMsg, setProgressMsg] = useState(`Click Compile or press ${MOD_KEY === '⌘' ? '⌘S' : 'Ctrl+S'} to typeset PDF locally.`);
   const [compileLog, setCompileLog] = useState('');
   const [showRawLog, setShowRawLog] = useState(false);
   const [showMathPreview, setShowMathPreview] = useState(false);

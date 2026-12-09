@@ -3,6 +3,7 @@ import { Globe, Menu, Moon, Settings, Sun } from 'lucide-react';
 import type { LocaleCode, ParsedRoute } from '../../types/tool';
 import { SUPPORTED_LOCALES, useT } from '../../i18n';
 import { toggleLightDarkTheme, usePreferences } from '../../state/preferences';
+import { MOD_KEY } from '../../utils/platform';
 
 export interface TopBarProps {
   route: ParsedRoute;
@@ -63,7 +64,7 @@ export function TopBar({
                 onClick={onOpenCommandPalette}
                 className="inline-flex items-center gap-1 cursor-pointer hover:text-[var(--ink)]"
               >
-                <kbd className="jk-keycap">⌘</kbd>
+                <kbd className="jk-keycap">{MOD_KEY}</kbd>
                 <kbd className="jk-keycap">K</kbd>
                 <span>{t('topBar.searchHint')}</span>
               </button>
@@ -72,7 +73,7 @@ export function TopBar({
                 onClick={onOpenFilePicker}
                 className="inline-flex items-center gap-1 cursor-pointer hover:text-[var(--ink)]"
               >
-                <kbd className="jk-keycap">⌘</kbd>
+                <kbd className="jk-keycap">{MOD_KEY}</kbd>
                 <kbd className="jk-keycap">O</kbd>
                 <span>{t('topBar.openFileHint')}</span>
               </button>
@@ -81,7 +82,7 @@ export function TopBar({
                 onClick={onTriggerPaste}
                 className="inline-flex items-center gap-1 cursor-pointer hover:text-[var(--ink)]"
               >
-                <kbd className="jk-keycap">⌘</kbd>
+                <kbd className="jk-keycap">{MOD_KEY}</kbd>
                 <kbd className="jk-keycap">V</kbd>
                 <span>{t('topBar.pasteHint')}</span>
               </button>

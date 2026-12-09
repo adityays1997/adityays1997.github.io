@@ -3,6 +3,7 @@ import enDict from './locales/en.json';
 import type { LocaleCode } from '../types/tool';
 import { setSavedLocale, usePreferences } from '../state/preferences';
 import { isRtlLocaleCode, isValidLocale } from '../utils/router';
+import { platformShortcutText } from '../utils/platform';
 
 export interface LocaleInfo {
   code: LocaleCode;
@@ -127,9 +128,10 @@ export function translate(
     getNested(activeDict, key) ?? getNested(enDict, key) ?? key;
 
   if (typeof raw !== 'string') return key;
-  if (!vars) return raw;
+  const text = platformShortcutText(raw);
+  if (!vars) return text;
 
-  return raw.replace(/\{(\w+)\}/g, (_, k: string) =>
+  return text.replace(/\{(\w+)\}/g, (_, k: string) =>
     vars[k] !== undefined ? String(vars[k]) : `{${k}}`
   );
 }

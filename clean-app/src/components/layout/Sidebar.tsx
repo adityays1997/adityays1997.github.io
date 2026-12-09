@@ -17,6 +17,7 @@ import { setSidebarCollapsed, usePreferences } from '../../state/preferences';
 import { CATEGORY_METAS, getToolsByCategory } from '../../tools/registry';
 import { resolveAssetUrl } from '../../utils/assets';
 import { CategoryIcon } from './Icons';
+import { MOD_KEY } from '../../utils/platform';
 
 export interface SidebarProps {
   route: ParsedRoute;
@@ -218,7 +219,7 @@ export function Sidebar({
           </span>
           {!collapsed && (
             <span className="flex items-center gap-1 shrink-0">
-              <kbd className="jk-keycap">⌘</kbd>
+              <kbd className="jk-keycap">{MOD_KEY}</kbd>
               <kbd className="jk-keycap">K</kbd>
             </span>
           )}

@@ -9,6 +9,7 @@ import {
 } from '../../tools/registry';
 import { resolveAssetUrl } from '../../utils/assets';
 import { CategoryIcon } from '../layout/Icons';
+import { MOD_KEY } from '../../utils/platform';
 
 export interface HomePageProps {
   onNavigate: (canonicalPath: string) => void;
@@ -148,7 +149,7 @@ export function HomePage({
                 >
                   <ClipboardPaste className="w-4 h-4" aria-hidden="true" />
                   <span>{t('home.pasteBtn')}</span>
-                  <kbd className="jk-keycap">⌘</kbd>
+                  <kbd className="jk-keycap">{MOD_KEY}</kbd>
                   <kbd className="jk-keycap">V</kbd>
                 </button>
               </div>
