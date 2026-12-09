@@ -175,7 +175,14 @@ function collect(dirRel) {
 collect('assets');
 collect('icons');
 collect('pdfjs');
-const cacheVersion = crypto.createHash('sha256').update(precacheUrls.join('|')).digest('hex').slice(0, 12);
+// Version the cache by file contents, so changing a file (even with the same name) updates installed copies.
+const versionHash = crypto.createHash('sha256');
+for (const url of precacheUrls) {
+  const file = path.join(distDir, url === '/' ? 'index.html' : url.slice(1));
+  versionHash.update(url);
+  if (fs.existsSync(file) && fs.statSync(file).isFile()) versionHash.update(fs.readFileSync(file));
+}
+const cacheVersion = versionHash.digest('hex').slice(0, 12);
 
 const swSource = `const CACHE_NAME = 'toolbox-offline-${cacheVersion}';
 const PRECACHE_URLS = ${JSON.stringify(precacheUrls, null, 2)};
