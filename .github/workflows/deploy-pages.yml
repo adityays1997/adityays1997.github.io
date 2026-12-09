@@ -1,0 +1,149 @@
+name: Deploy Personal ToolBox to GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: clean-app
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+          cache-dependency-path: clean-app/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Verify tool catalog integrity
+        run: npm run check:progress
+
+      - name: Verify i18n parity across all 22 locales
+        run: npm run check:i18n
+
+      - name: Build web bundle and prerender localized shells
+        run: npm run build:web
+        env:
+          SITE_ORIGIN: https://${{ github.repository_owner }}.github.io
+
+      # ---- Android APK (same web app, bundled offline, no internet permission) ----
+      - name: Check for the APK signing key
+        id: key
+        env:
+          KEYSTORE: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+        run: |
+          if [ -n "$KEYSTORE" ]; then echo "present=true" >> "$GITHUB_OUTPUT"; else
+            echo "present=false" >> "$GITHUB_OUTPUT"
+            echo "::warning::ANDROID_KEYSTORE_BASE64 secret is not set: the APK is built with a test key and not published."
+          fi
+
+      - name: Set up Java for the APK
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Build the APK
+        working-directory: android
+        env:
+          KEYSTORE: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+        run: |
+          mkdir -p signing
+          if [ -n "$KEYSTORE" ]; then
+          echo "$KEYSTORE" | base64 -d > signing/toolbox.jks
+          printf 'storePassword=%s\nkeyPassword=%s\nkeyAlias=toolbox\n' "$KEYSTORE_PASSWORD" "$KEYSTORE_PASSWORD" > signing/signing.properties
+          fi
+
+          # Bundle the built web app (the SPA shell serves every route, so the
+          # prerendered per-route HTML copies are not needed in the APK).
+          www=app/src/main/assets/www
+          rm -rf "$www" && mkdir -p "$www"
+          cd ../clean-app/dist-web
+          cp -r index.html 404.html assets pdfjs icons ../../android/$www/
+          [ -d tex ] && cp -r tex ../../android/$www/
+          cp *.svg *.ico *.png manifest.webmanifest playground.html ../../android/$www/ 2>/dev/null || true
+          cd ../../android
+          du -sh "$www"
+
+          chmod +x gradlew
+          ./gradlew assembleRelease --no-daemon --stacktrace
+          rm -rf signing
+
+          apk=app/build/outputs/apk/release/app-release.apk
+          aapt2="$(ls -d "$ANDROID_HOME"/build-tools/*/ | sort -V | tail -n 1)aapt2"
+          "$aapt2" dump permissions "$apk" | tee permissions.txt
+          if grep -Eq 'android.permission.INTERNET' permissions.txt; then
+            echo "::error::The APK requests internet access"; exit 1
+          fi
+          mkdir -p ../apk-out
+          cp "$apk" ../apk-out/PersonalToolBox.apk
+
+          # Lite build: same app and key, without the 118 MB LaTeX engine.
+          rm -rf "$www/tex"
+          if [ -n "$KEYSTORE" ]; then
+          mkdir -p signing
+          echo "$KEYSTORE" | base64 -d > signing/toolbox.jks
+          printf 'storePassword=%s\nkeyPassword=%s\nkeyAlias=toolbox\n' "$KEYSTORE_PASSWORD" "$KEYSTORE_PASSWORD" > signing/signing.properties
+          fi
+          ./gradlew assembleRelease --no-daemon
+          rm -rf signing
+          cp "$apk" ../apk-out/PersonalToolBox-lite.apk
+          ls -la ../apk-out
+
+      - name: Publish the APKs as a GitHub release
+        if: steps.key.outputs.present == 'true'
+        working-directory: apk-out
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete android-latest --yes --cleanup-tag -R "${{ github.repository }}" || true
+          gh release create android-latest PersonalToolBox.apk PersonalToolBox-lite.apk \
+            -R "${{ github.repository }}" --target "${{ github.sha }}" \
+            --title "Personal ToolBox for Android" \
+            --notes "Install PersonalToolBox.apk (everything, including the offline LaTeX editor) or PersonalToolBox-lite.apk (same app without the LaTeX editor). Both are signed with the same key, so you can switch between them and every new build installs as an update. No internet permission."
+
+      - name: Keep a copy of the APKs with this run
+        uses: actions/upload-artifact@v4
+        with:
+          name: PersonalToolBox-apk
+          path: apk-out/*.apk
+
+      - name: Upload GitHub Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: clean-app/dist-web
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
