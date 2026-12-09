@@ -59,7 +59,7 @@ class ToolErrorBoundary extends Component<
           <button
             type="button"
             onClick={() => this.setState({ error: null })}
-            className="px-3 py-1.5 text-xs font-bold bg-[var(--accent-yellow)] text-[#111111] jk-tactile-sm cursor-pointer"
+            className="px-3 py-1.5 text-xs font-bold bg-[var(--accent-yellow)] text-[#1c1238] jk-tactile-sm cursor-pointer"
             style={{ borderRadius: 'var(--radius-sm)' }}
           >
             Reset workspace
@@ -92,8 +92,8 @@ export function ToolTopBarHeader({ tool, onNavigate }: ToolHeaderBarProps) {
         className="w-8 h-8 shrink-0 inline-flex items-center justify-center cursor-pointer"
         style={{
           backgroundColor: catMeta.accentVar,
-          color: '#111111',
-          border: '2px solid #111111',
+          color: '#1c1238',
+          border: '2px solid #1c1238',
           borderRadius: 'var(--radius-sm)'
         }}
       >
@@ -240,7 +240,7 @@ export function ToolShell({
         >
           <span className="flex items-center gap-2 font-semibold">
             <span
-              className="w-2 h-2 rounded-full bg-[var(--accent-mint)] border border-[#111111] inline-block"
+              className="w-2 h-2 rounded-full bg-[var(--accent-mint)] border border-[#1c1238] inline-block"
               aria-hidden="true"
             />
             <span>{statusText || t('toolShell.statusReady')}</span>
@@ -298,8 +298,8 @@ export function ToolShell({
                           className="w-6 h-6 shrink-0 inline-flex items-center justify-center"
                           style={{
                             backgroundColor: relCat.accentVar,
-                            color: '#111111',
-                            border: '1.5px solid #111111',
+                            color: '#1c1238',
+                            border: '1.5px solid #1c1238',
                             borderRadius: '5px'
                           }}
                         >

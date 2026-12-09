@@ -128,7 +128,7 @@ export function ImageRedactTool({
               onPointerDown={onPointerDown}
               onPointerMove={onPointerMove}
               onPointerUp={onPointerUp}
-              className="max-w-full max-h-[540px] object-contain border-2 border-[#111111] cursor-crosshair touch-none"
+              className="max-w-full max-h-[540px] object-contain border-2 border-[#1c1238] cursor-crosshair touch-none"
             />
           </div>
 
@@ -142,7 +142,7 @@ export function ImageRedactTool({
                     type="button"
                     onClick={() => setRedactMode(m)}
                     className={`py-1.5 text-xs font-extrabold uppercase cursor-pointer ${
-                      redactMode === m ? 'bg-[var(--accent-yellow)] text-[#111111]' : 'bg-[var(--bg-subtle)]'
+                      redactMode === m ? 'bg-[var(--accent-yellow)] text-[#1c1238]' : 'bg-[var(--bg-subtle)]'
                     }`}
                     style={{ border: 'var(--border)', borderRadius: 'var(--radius-sm)' }}
                   >
@@ -188,7 +188,7 @@ export function ImageRedactTool({
                   }
                 ])
               }
-              className="w-full py-2 text-xs font-bold bg-[var(--accent-sky)] text-[#111111] jk-tactile-sm cursor-pointer"
+              className="w-full py-2 text-xs font-bold bg-[var(--accent-sky)] text-[#1c1238] jk-tactile-sm cursor-pointer"
               style={{ borderRadius: 'var(--radius-sm)' }}
             >
               Add Sample Redaction Box
@@ -284,7 +284,7 @@ export function ImageCompareTool() {
     <div className="space-y-4">
       <div className="flex flex-wrap items-center justify-between gap-2 p-3 bg-[var(--surface)] jk-surface">
         <div className="flex flex-wrap items-center gap-2">
-          <label className="px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[#111111] jk-tactile-sm cursor-pointer" style={{ borderRadius: 'var(--radius-sm)' }}>
+          <label className="px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[#1c1238] jk-tactile-sm cursor-pointer" style={{ borderRadius: 'var(--radius-sm)' }}>
             Before Image
             <input
               type="file"
@@ -293,7 +293,7 @@ export function ImageCompareTool() {
               onChange={(e) => e.target.files?.[0] && void handleFile(e.target.files[0], 'before')}
             />
           </label>
-          <label className="px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-sky)] text-[#111111] jk-tactile-sm cursor-pointer" style={{ borderRadius: 'var(--radius-sm)' }}>
+          <label className="px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-sky)] text-[#1c1238] jk-tactile-sm cursor-pointer" style={{ borderRadius: 'var(--radius-sm)' }}>
             After Image
             <input
               type="file"
@@ -316,7 +316,7 @@ export function ImageCompareTool() {
           type="button"
           disabled={!beforeUrl || !afterUrl}
           onClick={handleExportSplit}
-          className="px-3.5 py-1.5 text-xs font-extrabold bg-[var(--accent-mint)] text-[#111111] jk-tactile-sm cursor-pointer disabled:opacity-50"
+          className="px-3.5 py-1.5 text-xs font-extrabold bg-[var(--accent-mint)] text-[#1c1238] jk-tactile-sm cursor-pointer disabled:opacity-50"
           style={{ borderRadius: 'var(--radius-sm)' }}
         >
           Export Split PNG
@@ -327,7 +327,7 @@ export function ImageCompareTool() {
         <div className="p-4 bg-[var(--surface)] jk-surface space-y-3">
           <div
             data-testid="compare-stage"
-            className="relative mx-auto max-w-3xl overflow-hidden border-2 border-[#111111] select-none"
+            className="relative mx-auto max-w-3xl overflow-hidden border-2 border-[#1c1238] select-none"
           >
             <img src={afterUrl} alt="After comparison" className="block w-full h-auto" />
             <div
@@ -337,7 +337,7 @@ export function ImageCompareTool() {
               <img src={beforeUrl} alt="Before comparison" className="block w-full h-auto" />
             </div>
             <div
-              className="absolute inset-y-0 w-1 bg-[#111111]"
+              className="absolute inset-y-0 w-1 bg-[#1c1238]"
               style={{ left: `${splitPct}%` }}
             />
           </div>
@@ -360,7 +360,7 @@ export function ImageCompareTool() {
           <button
             type="button"
             onClick={loadSamplePair}
-            className="px-4 py-2 text-xs font-extrabold bg-[var(--accent-yellow)] text-[#111111] jk-tactile-sm cursor-pointer"
+            className="px-4 py-2 text-xs font-extrabold bg-[var(--accent-yellow)] text-[#1c1238] jk-tactile-sm cursor-pointer"
             style={{ borderRadius: 'var(--radius-sm)' }}
           >
             Load Sample Pair

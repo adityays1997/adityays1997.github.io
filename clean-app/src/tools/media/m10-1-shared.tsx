@@ -166,7 +166,7 @@ export function AudioInputPanel({
           <button
             type="button"
             onClick={() => void state.loadSample()}
-            className="px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-sky)] text-[#111111] jk-tactile-sm cursor-pointer"
+            className="px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-sky)] text-[#1c1238] jk-tactile-sm cursor-pointer"
             style={{ borderRadius: 'var(--radius-sm)' }}
           >
             {sampleLabel}
@@ -190,7 +190,7 @@ export function AudioInputPanel({
 
       {state.error && (
         <div
-          className="p-2.5 text-xs font-bold bg-[var(--accent-coral)] text-[#111111]"
+          className="p-2.5 text-xs font-bold bg-[var(--accent-coral)] text-[#1c1238]"
           style={{ border: 'var(--border-on-accent)', borderRadius: 'var(--radius-sm)' }}
         >
           {state.error}
@@ -328,7 +328,7 @@ export function AudioOutputPlayer({
         <button
           type="button"
           onClick={() => triggerBlobDownload(wavBlob, filename)}
-          className="px-4 py-2 text-xs font-extrabold bg-[var(--accent-yellow)] text-[#111111] jk-tactile-sm cursor-pointer"
+          className="px-4 py-2 text-xs font-extrabold bg-[var(--accent-yellow)] text-[#1c1238] jk-tactile-sm cursor-pointer"
           style={{ borderRadius: 'var(--radius-sm)' }}
         >
           Download WAV ({formatBytes(wavBlob.size)})

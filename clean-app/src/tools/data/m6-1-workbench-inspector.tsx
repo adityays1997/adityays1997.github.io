@@ -104,7 +104,7 @@ export function WorkbenchInspector(props: WorkbenchInspectorProps) {
           <div className="grid grid-cols-2 gap-2 font-mono-jk text-xs">
             <div
               className={`p-2 rounded border border-[var(--ink)] ${
-                jsonCheck.valid ? 'bg-[var(--accent-mint)] text-[#111111]' : 'bg-[var(--accent-coral)] text-[#111111]'
+                jsonCheck.valid ? 'bg-[var(--accent-mint)] text-[#1c1238]' : 'bg-[var(--accent-coral)] text-[#1c1238]'
               }`}
             >
               <div className="text-[10px] font-bold">STATUS</div>
@@ -184,7 +184,7 @@ export function WorkbenchInspector(props: WorkbenchInspectorProps) {
               <button
                 type="button"
                 onClick={() => onApplyCsvAction('clean')}
-                className="py-1.5 px-2 text-xs font-extrabold bg-[var(--accent-lime)] text-[#111111] jk-tactile-sm cursor-pointer"
+                className="py-1.5 px-2 text-xs font-extrabold bg-[var(--accent-lime)] text-[#1c1238] jk-tactile-sm cursor-pointer"
                 style={{ borderRadius: 'var(--radius-sm)' }}
               >
                 Clean CSV
@@ -192,7 +192,7 @@ export function WorkbenchInspector(props: WorkbenchInspectorProps) {
               <button
                 type="button"
                 onClick={() => onApplyCsvAction('rfc')}
-                className="py-1.5 px-2 text-xs font-extrabold bg-[var(--accent-sky)] text-[#111111] jk-tactile-sm cursor-pointer"
+                className="py-1.5 px-2 text-xs font-extrabold bg-[var(--accent-sky)] text-[#1c1238] jk-tactile-sm cursor-pointer"
                 style={{ borderRadius: 'var(--radius-sm)' }}
               >
                 Normalize
@@ -240,7 +240,7 @@ export function WorkbenchInspector(props: WorkbenchInspectorProps) {
               <button
                 type="button"
                 onClick={() => onApplyJsonFormat('2', sortKeys)}
-                className="inline-flex items-center justify-center gap-1 py-1.5 px-2 text-xs font-extrabold bg-[var(--accent-lime)] text-[#111111] jk-tactile-sm cursor-pointer"
+                className="inline-flex items-center justify-center gap-1 py-1.5 px-2 text-xs font-extrabold bg-[var(--accent-lime)] text-[#1c1238] jk-tactile-sm cursor-pointer"
                 style={{ borderRadius: 'var(--radius-sm)' }}
               >
                 <Sparkles className="w-3.5 h-3.5" aria-hidden="true" />
@@ -249,7 +249,7 @@ export function WorkbenchInspector(props: WorkbenchInspectorProps) {
               <button
                 type="button"
                 onClick={() => onApplyJsonFormat('min', sortKeys)}
-                className="py-1.5 px-2 text-xs font-extrabold bg-[var(--accent-sky)] text-[#111111] jk-tactile-sm cursor-pointer"
+                className="py-1.5 px-2 text-xs font-extrabold bg-[var(--accent-sky)] text-[#1c1238] jk-tactile-sm cursor-pointer"
                 style={{ borderRadius: 'var(--radius-sm)' }}
               >
                 Minify
@@ -263,7 +263,7 @@ export function WorkbenchInspector(props: WorkbenchInspectorProps) {
             type="button"
             onClick={onCopy}
             disabled={!canExport}
-            className="inline-flex items-center justify-center gap-1 py-1.5 px-2 text-xs font-extrabold bg-[var(--accent-yellow)] text-[#111111] jk-tactile-sm cursor-pointer disabled:opacity-45"
+            className="inline-flex items-center justify-center gap-1 py-1.5 px-2 text-xs font-extrabold bg-[var(--accent-yellow)] text-[#1c1238] jk-tactile-sm cursor-pointer disabled:opacity-45"
             style={{ borderRadius: 'var(--radius-sm)' }}
           >
             {copied ? <Check className="w-3.5 h-3.5" aria-hidden="true" /> : <Copy className="w-3.5 h-3.5" aria-hidden="true" />}
@@ -273,7 +273,7 @@ export function WorkbenchInspector(props: WorkbenchInspectorProps) {
             type="button"
             onClick={onDownload}
             disabled={!canExport}
-            className="inline-flex items-center justify-center gap-1 py-1.5 px-2 text-xs font-extrabold bg-[var(--accent-mint)] text-[#111111] jk-tactile-sm cursor-pointer disabled:opacity-45"
+            className="inline-flex items-center justify-center gap-1 py-1.5 px-2 text-xs font-extrabold bg-[var(--accent-mint)] text-[#1c1238] jk-tactile-sm cursor-pointer disabled:opacity-45"
             style={{ borderRadius: 'var(--radius-sm)' }}
           >
             <Download className="w-3.5 h-3.5" aria-hidden="true" />

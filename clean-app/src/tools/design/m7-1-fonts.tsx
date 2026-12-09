@@ -38,7 +38,7 @@ function FontPairingPanel() {
               className="px-3 py-1 text-xs font-extrabold uppercase jk-tactile-sm cursor-pointer"
               style={{
                 backgroundColor: mood === m ? 'var(--accent-yellow)' : 'var(--surface)',
-                color: mood === m ? '#111111' : 'var(--ink)',
+                color: mood === m ? '#1c1238' : 'var(--ink)',
                 borderRadius: 'var(--radius-sm)'
               }}
             >
@@ -118,7 +118,7 @@ function FontInspectorPanel({
         <button
           type="button"
           onClick={() => fileRef.current?.click()}
-          className="px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[#111111] jk-tactile-sm cursor-pointer"
+          className="px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[#1c1238] jk-tactile-sm cursor-pointer"
           style={{ borderRadius: 'var(--radius-sm)' }}
         >
           Open Font (.ttf / .otf / .woff)
@@ -126,7 +126,7 @@ function FontInspectorPanel({
         <button
           type="button"
           onClick={() => inspectBytes(createSampleSfntFont(), 'toolbox-specimen.ttf')}
-          className="px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-mint)] text-[#111111] jk-tactile-sm cursor-pointer"
+          className="px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-mint)] text-[#1c1238] jk-tactile-sm cursor-pointer"
           style={{ borderRadius: 'var(--radius-sm)' }}
         >
           Load Sample Font

@@ -87,7 +87,7 @@ public class MainActivity extends Activity {
         bridgeScript = readAssetText("bridge.js");
 
         webView = new WebView(this);
-        webView.setBackgroundColor(Color.parseColor("#F5EEE2"));
+        webView.setBackgroundColor(Color.parseColor("#F4F0FB"));
         setContentView(webView);
         applySystemBarInsets(webView);
 

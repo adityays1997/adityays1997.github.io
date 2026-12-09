@@ -18,7 +18,7 @@ const RADIUS_SM = { borderRadius: 'var(--radius-sm)' } as const;
 
 function ActionBtn({ onClick, tone = 'var(--accent-sky)', children }: { onClick: () => void; tone?: string; children: ReactNode }) {
   return (
-    <button type="button" onClick={onClick} className="px-4 py-2 text-xs font-extrabold text-[#111111] jk-tactile-sm cursor-pointer" style={{ ...RADIUS_SM, backgroundColor: tone }}>
+    <button type="button" onClick={onClick} className="px-4 py-2 text-xs font-extrabold text-[#1c1238] jk-tactile-sm cursor-pointer" style={{ ...RADIUS_SM, backgroundColor: tone }}>
       {children}
     </button>
   );
@@ -251,7 +251,7 @@ export function DtmfGeneratorTool() {
           {KEYPAD_KEYS.map((key) => {
             const pair = DTMF_FREQUENCIES[key];
             return (
-              <button key={key} type="button" onClick={() => triggerKey(key)} className="py-2.5 px-2 bg-[var(--bg-subtle)] hover:bg-[var(--accent-yellow)] hover:text-[#111111] jk-tactile-sm cursor-pointer text-center" style={RADIUS_SM}>
+              <button key={key} type="button" onClick={() => triggerKey(key)} className="py-2.5 px-2 bg-[var(--bg-subtle)] hover:bg-[var(--accent-yellow)] hover:text-[#1c1238] jk-tactile-sm cursor-pointer text-center" style={RADIUS_SM}>
                 <div className="text-base font-extrabold font-mono-jk">{key}</div>
                 <div className="text-[10px] font-mono-jk text-[var(--ink-muted)]">{pair[0]}+{pair[1]}</div>
               </button>

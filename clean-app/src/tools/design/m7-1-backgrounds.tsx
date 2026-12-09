@@ -44,7 +44,7 @@ function GradientPanel() {
   const [stops, setStops] = useState<GradientStop[]>([
     { id: '1', color: '#5b7cfa', position: 0 },
     { id: '2', color: '#ff5c8a', position: 52 },
-    { id: '3', color: '#ffd84d', position: 100 }
+    { id: '3', color: '#b79cff', position: 100 }
   ]);
 
   const out = useMemo(
@@ -86,7 +86,7 @@ function GradientPanel() {
             <button
               type="button"
               onClick={() => setStops((p) => [...p, { id: String(Date.now()), color: '#6ee7b7', position: 75 }])}
-              className="px-2.5 py-1 text-xs font-extrabold bg-[var(--accent-mint)] text-[#111111] jk-tactile-sm cursor-pointer"
+              className="px-2.5 py-1 text-xs font-extrabold bg-[var(--accent-mint)] text-[#1c1238] jk-tactile-sm cursor-pointer"
               style={{ borderRadius: 'var(--radius-sm)' }}
             >
               + Add Stop
@@ -126,7 +126,7 @@ function MeshGradientPanel() {
   const { setStatusText } = useToolShell();
   const [baseHex, setBaseHex] = useState('#fffdf8');
   const [nodes, setNodes] = useState<MeshNode[]>([
-    { id: 'n1', x: 18, y: 22, color: '#ffd84d', spread: 58 },
+    { id: 'n1', x: 18, y: 22, color: '#b79cff', spread: 58 },
     { id: 'n2', x: 82, y: 20, color: '#ff5c8a', spread: 55 },
     { id: 'n3', x: 75, y: 80, color: '#5b7cfa', spread: 60 },
     { id: 'n4', x: 22, y: 78, color: '#6ee7b7', spread: 55 }
@@ -399,7 +399,7 @@ function NoiseTexturePanel() {
               <input type="checkbox" checked={monochrome} onChange={(e) => setMonochrome(e.target.checked)} />
               Monochrome
             </label>
-            <button type="button" onClick={() => setSeed((s) => s + 31)} className="px-3 py-1 text-xs font-extrabold bg-[var(--accent-yellow)] text-[#111111] jk-tactile-sm cursor-pointer" style={{ borderRadius: 'var(--radius-sm)' }}>
+            <button type="button" onClick={() => setSeed((s) => s + 31)} className="px-3 py-1 text-xs font-extrabold bg-[var(--accent-yellow)] text-[#1c1238] jk-tactile-sm cursor-pointer" style={{ borderRadius: 'var(--radius-sm)' }}>
               New Seed
             </button>
             <ActionButton label="Download PNG" accent="var(--accent-mint)" onClick={handlePng} />

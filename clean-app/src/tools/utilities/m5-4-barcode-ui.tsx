@@ -172,7 +172,7 @@ export function M54BarcodeUi({
       </div>
 
       {barcodeState.error && (
-        <div role="alert" className="p-3 bg-[var(--accent-coral)] text-[#111111] jk-surface flex items-center gap-2 text-xs font-bold">
+        <div role="alert" className="p-3 bg-[var(--accent-coral)] text-[#1c1238] jk-surface flex items-center gap-2 text-xs font-bold">
           <AlertTriangle className="w-4 h-4 shrink-0" />
           <span>{barcodeState.error}</span>
         </div>
@@ -202,7 +202,7 @@ export function M54BarcodeUi({
                     mime: 'image/svg+xml;charset=utf-8'
                   })
                 }
-                className="inline-flex items-center gap-1 px-3 py-1.5 text-xs font-bold bg-[var(--accent-yellow)] text-[#111111] jk-tactile-sm cursor-pointer"
+                className="inline-flex items-center gap-1 px-3 py-1.5 text-xs font-bold bg-[var(--accent-yellow)] text-[#1c1238] jk-tactile-sm cursor-pointer"
                 style={{ borderRadius: 'var(--radius-sm)' }}
               >
                 <Download className="w-3.5 h-3.5" aria-hidden="true" />
@@ -211,7 +211,7 @@ export function M54BarcodeUi({
               <button
                 type="button"
                 onClick={() => void downloadSvgAsPng(barcodeState.res!.svg, `${tool.slug}.png`)}
-                className="inline-flex items-center gap-1 px-3 py-1.5 text-xs font-bold bg-[var(--accent-mint)] text-[#111111] jk-tactile-sm cursor-pointer"
+                className="inline-flex items-center gap-1 px-3 py-1.5 text-xs font-bold bg-[var(--accent-mint)] text-[#1c1238] jk-tactile-sm cursor-pointer"
                 style={{ borderRadius: 'var(--radius-sm)' }}
               >
                 <Download className="w-3.5 h-3.5" aria-hidden="true" />

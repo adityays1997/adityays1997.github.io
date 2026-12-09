@@ -201,7 +201,7 @@ export function JsonSpecializedTools({ tool, initialFile, onClearInitialFile }: 
         <button
           type="button"
           onClick={handleLoadSample}
-          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-lavender)] text-[#111111] jk-tactile-sm cursor-pointer"
+          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-lavender)] text-[#1c1238] jk-tactile-sm cursor-pointer"
           style={{ borderRadius: 'var(--radius-sm)' }}
         >
           <Play className="w-3.5 h-3.5" aria-hidden="true" />
@@ -251,7 +251,7 @@ export function JsonSpecializedTools({ tool, initialFile, onClearInitialFile }: 
                 if (!l.error) setInput(l.output);
                 if (!r.error) setSecondaryInput(r.output);
               }}
-              className="px-2.5 py-1.5 text-xs font-bold bg-[var(--accent-sky)] text-[#111111] jk-tactile-sm cursor-pointer"
+              className="px-2.5 py-1.5 text-xs font-bold bg-[var(--accent-sky)] text-[#1c1238] jk-tactile-sm cursor-pointer"
               style={{ borderRadius: 'var(--radius-sm)' }}
             >
               Format Both
@@ -277,7 +277,7 @@ export function JsonSpecializedTools({ tool, initialFile, onClearInitialFile }: 
               type="button"
               onClick={handleInferSchema}
               disabled={!input.trim()}
-              className="inline-flex items-center gap-1 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-lime)] text-[#111111] jk-tactile-sm cursor-pointer disabled:opacity-45"
+              className="inline-flex items-center gap-1 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-lime)] text-[#1c1238] jk-tactile-sm cursor-pointer disabled:opacity-45"
               style={{ borderRadius: 'var(--radius-sm)' }}
             >
               <Sparkles className="w-3.5 h-3.5" />
@@ -330,7 +330,7 @@ export function JsonSpecializedTools({ tool, initialFile, onClearInitialFile }: 
         <div
           role="status"
           className={`p-3 jk-surface flex items-center gap-2.5 text-sm font-bold ${
-            validatorResult.valid ? 'bg-[var(--accent-mint)] text-[#111111]' : 'bg-[var(--accent-coral)] text-[#111111]'
+            validatorResult.valid ? 'bg-[var(--accent-mint)] text-[#1c1238]' : 'bg-[var(--accent-coral)] text-[#1c1238]'
           }`}
         >
           {validatorResult.valid ? <CheckCircle2 className="w-5 h-5 shrink-0" /> : <AlertTriangle className="w-5 h-5 shrink-0" />}
@@ -346,7 +346,7 @@ export function JsonSpecializedTools({ tool, initialFile, onClearInitialFile }: 
         <div
           role="status"
           className={`p-3 jk-surface flex items-center gap-2.5 text-sm font-bold ${
-            schemaResult.valid && !schemaResult.error ? 'bg-[var(--accent-mint)] text-[#111111]' : 'bg-[var(--accent-coral)] text-[#111111]'
+            schemaResult.valid && !schemaResult.error ? 'bg-[var(--accent-mint)] text-[#1c1238]' : 'bg-[var(--accent-coral)] text-[#1c1238]'
           }`}
         >
           {schemaResult.valid && !schemaResult.error ? <CheckCircle2 className="w-5 h-5 shrink-0" /> : <AlertTriangle className="w-5 h-5 shrink-0" />}
@@ -388,7 +388,7 @@ export function JsonSpecializedTools({ tool, initialFile, onClearInitialFile }: 
                 type="button"
                 onClick={() => void handleCopy()}
                 disabled={!exportText}
-                className="inline-flex items-center gap-1 px-2 py-0.5 text-[11px] font-bold bg-[var(--accent-yellow)] text-[#111111] jk-tactile-sm cursor-pointer disabled:opacity-45"
+                className="inline-flex items-center gap-1 px-2 py-0.5 text-[11px] font-bold bg-[var(--accent-yellow)] text-[#1c1238] jk-tactile-sm cursor-pointer disabled:opacity-45"
                 style={{ borderRadius: 'var(--radius-sm)' }}
               >
                 {copied ? <Check className="w-3 h-3" /> : <Copy className="w-3 h-3" />}
@@ -415,7 +415,7 @@ export function JsonSpecializedTools({ tool, initialFile, onClearInitialFile }: 
                   type="button"
                   onClick={() => void handleCopy()}
                   disabled={!exportText}
-                  className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--accent-yellow)] text-[#111111] jk-tactile-sm cursor-pointer disabled:opacity-45"
+                  className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--accent-yellow)] text-[#1c1238] jk-tactile-sm cursor-pointer disabled:opacity-45"
                   style={{ borderRadius: 'var(--radius-sm)' }}
                 >
                   {copied ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
@@ -425,7 +425,7 @@ export function JsonSpecializedTools({ tool, initialFile, onClearInitialFile }: 
                   type="button"
                   onClick={handleDownload}
                   disabled={!exportText}
-                  className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--accent-mint)] text-[#111111] jk-tactile-sm cursor-pointer disabled:opacity-45"
+                  className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--accent-mint)] text-[#1c1238] jk-tactile-sm cursor-pointer disabled:opacity-45"
                   style={{ borderRadius: 'var(--radius-sm)' }}
                 >
                   <Download className="w-3.5 h-3.5" />
@@ -474,9 +474,9 @@ export function JsonSpecializedTools({ tool, initialFile, onClearInitialFile }: 
               <span>DIFF RESULT</span>
               {diffResult.valid && (
                 <>
-                  <span className="px-2 py-0.5 bg-[var(--accent-mint)] text-[#111111] border border-[#111111] rounded">+{diffResult.counts.added} added</span>
-                  <span className="px-2 py-0.5 bg-[var(--accent-coral)] text-[#111111] border border-[#111111] rounded">-{diffResult.counts.removed} removed</span>
-                  <span className="px-2 py-0.5 bg-[var(--accent-yellow)] text-[#111111] border border-[#111111] rounded">~{diffResult.counts.changed} changed</span>
+                  <span className="px-2 py-0.5 bg-[var(--accent-mint)] text-[#1c1238] border border-[#1c1238] rounded">+{diffResult.counts.added} added</span>
+                  <span className="px-2 py-0.5 bg-[var(--accent-coral)] text-[#1c1238] border border-[#1c1238] rounded">-{diffResult.counts.removed} removed</span>
+                  <span className="px-2 py-0.5 bg-[var(--accent-yellow)] text-[#1c1238] border border-[#1c1238] rounded">~{diffResult.counts.changed} changed</span>
                 </>
               )}
             </div>
@@ -527,9 +527,9 @@ export function JsonSpecializedTools({ tool, initialFile, onClearInitialFile }: 
                     key={idx}
                     className={`px-2 whitespace-pre ${
                       ln.type === 'added'
-                        ? 'bg-[var(--accent-mint)]/45 text-[#111111]'
+                        ? 'bg-[var(--accent-mint)]/45 text-[#1c1238]'
                         : ln.type === 'removed'
-                          ? 'bg-[var(--accent-coral)]/40 text-[#111111]'
+                          ? 'bg-[var(--accent-coral)]/40 text-[#1c1238]'
                           : ''
                     }`}
                   >

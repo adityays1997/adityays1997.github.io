@@ -138,7 +138,7 @@ export function GifMakerTool({
           type="button"
           disabled={items.length === 0 || busy}
           onClick={() => void buildGif()}
-          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-sky)] text-[#111111] jk-tactile-sm cursor-pointer disabled:opacity-45"
+          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-sky)] text-[#1c1238] jk-tactile-sm cursor-pointer disabled:opacity-45"
           style={{ borderRadius: 'var(--radius-sm)' }}
         >
           <Film className="w-3.5 h-3.5" aria-hidden="true" />
@@ -149,7 +149,7 @@ export function GifMakerTool({
           <button
             type="button"
             onClick={() => triggerDownloadBytes(gifResult.bytes, 'animated.gif', 'image/gif')}
-            className="ms-auto inline-flex items-center gap-1.5 px-3.5 py-1.5 text-xs font-extrabold bg-[var(--accent-mint)] text-[#111111] jk-tactile-sm cursor-pointer"
+            className="ms-auto inline-flex items-center gap-1.5 px-3.5 py-1.5 text-xs font-extrabold bg-[var(--accent-mint)] text-[#1c1238] jk-tactile-sm cursor-pointer"
             style={{ borderRadius: 'var(--radius-sm)' }}
           >
             <Download className="w-3.5 h-3.5" aria-hidden="true" />
@@ -159,7 +159,7 @@ export function GifMakerTool({
       </div>
 
       {error && (
-        <div className="p-3 bg-[var(--accent-coral)] text-[#111111] font-bold text-xs rounded border-2 border-[#111111]">
+        <div className="p-3 bg-[var(--accent-coral)] text-[#1c1238] font-bold text-xs rounded border-2 border-[#1c1238]">
           {error}
         </div>
       )}
@@ -201,7 +201,7 @@ export function GifMakerTool({
             {gifResult ? (
               <img src={gifResult.previewUrl} alt="Animated GIF preview" className="max-h-64 max-w-full object-contain" />
             ) : (
-              <span className="text-xs text-[#4a4740]">Animated GIF preview renders here</span>
+              <span className="text-xs text-[#574d72]">Animated GIF preview renders here</span>
             )}
           </div>
         </div>
@@ -305,7 +305,7 @@ export function GifToPngTool({
                 'application/zip'
               )
             }
-            className="inline-flex items-center gap-1.5 px-3.5 py-1.5 text-xs font-extrabold bg-[var(--accent-mint)] text-[#111111] jk-tactile-sm cursor-pointer"
+            className="inline-flex items-center gap-1.5 px-3.5 py-1.5 text-xs font-extrabold bg-[var(--accent-mint)] text-[#1c1238] jk-tactile-sm cursor-pointer"
             style={{ borderRadius: 'var(--radius-sm)' }}
           >
             <Download className="w-3.5 h-3.5" aria-hidden="true" />
@@ -315,7 +315,7 @@ export function GifToPngTool({
       )}
 
       {(error || extractErr) && (
-        <div className="p-3 bg-[var(--accent-coral)] text-[#111111] font-bold text-xs rounded border-2 border-[#111111]">
+        <div className="p-3 bg-[var(--accent-coral)] text-[#1c1238] font-bold text-xs rounded border-2 border-[#1c1238]">
           {error || extractErr}
         </div>
       )}

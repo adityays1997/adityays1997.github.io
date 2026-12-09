@@ -179,7 +179,7 @@ export function PdfSourceToolbar({
           type="button"
           onClick={() => inputRef.current?.click()}
           disabled={loading}
-          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-mint)] text-[#111111] jk-tactile-sm cursor-pointer disabled:opacity-60"
+          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-mint)] text-[#1c1238] jk-tactile-sm cursor-pointer disabled:opacity-60"
           style={{ borderRadius: 'var(--radius-sm)' }}
         >
           <FileUp className="w-3.5 h-3.5" aria-hidden="true" />
@@ -190,7 +190,7 @@ export function PdfSourceToolbar({
           type="button"
           onClick={onLoadSample}
           disabled={loading}
-          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[#111111] jk-tactile-sm cursor-pointer disabled:opacity-60"
+          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[#1c1238] jk-tactile-sm cursor-pointer disabled:opacity-60"
           style={{ borderRadius: 'var(--radius-sm)' }}
         >
           <Play className="w-3.5 h-3.5" aria-hidden="true" />
@@ -212,7 +212,7 @@ export function PdfSourceToolbar({
       {error && (
         <div
           role="alert"
-          className="p-3 bg-[var(--accent-coral)] text-[#111111] font-mono-jk text-xs font-bold flex items-center gap-2"
+          className="p-3 bg-[var(--accent-coral)] text-[#1c1238] font-mono-jk text-xs font-bold flex items-center gap-2"
           style={{ border: 'var(--border-on-accent)', borderRadius: 'var(--radius-sm)' }}
         >
           <AlertTriangle className="w-4 h-4 shrink-0" aria-hidden="true" />
@@ -250,7 +250,7 @@ export function PdfOutputCard({
       <button
         type="button"
         onClick={() => downloadPdfBytes(output.fileName, output.bytes, output.mime ?? 'application/pdf')}
-        className="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-extrabold bg-[var(--accent-mint)] text-[#111111] jk-tactile-sm cursor-pointer"
+        className="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-extrabold bg-[var(--accent-mint)] text-[#1c1238] jk-tactile-sm cursor-pointer"
         style={{ borderRadius: 'var(--radius-sm)' }}
       >
         <Download className="w-3.5 h-3.5" aria-hidden="true" />
@@ -273,7 +273,7 @@ export function PdfPageThumbPreview({
 }) {
   return (
     <div
-      className="relative aspect-[3/4] w-full bg-white border-2 border-[#111111] flex items-center justify-center overflow-hidden"
+      className="relative aspect-[3/4] w-full bg-white border-2 border-[#1c1238] flex items-center justify-center overflow-hidden"
       style={{ borderRadius: 'var(--radius-sm)' }}
     >
       {thumb?.dataUrl ? (
@@ -285,14 +285,14 @@ export function PdfPageThumbPreview({
         />
       ) : (
         <div
-          className="font-mono-jk text-xs font-extrabold text-[#111111] transition-transform duration-150"
+          className="font-mono-jk text-xs font-extrabold text-[#1c1238] transition-transform duration-150"
           style={{ transform: `rotate(${rotation}deg)` }}
         >
           PAGE {pageNumber}
         </div>
       )}
       {badge && (
-        <span className="absolute top-1.5 inset-inline-end-1.5 px-1.5 py-0.5 text-[10px] font-mono-jk font-extrabold bg-[var(--accent-yellow)] text-[#111111] border border-[#111111] rounded">
+        <span className="absolute top-1.5 inset-inline-end-1.5 px-1.5 py-0.5 text-[10px] font-mono-jk font-extrabold bg-[var(--accent-yellow)] text-[#1c1238] border border-[#1c1238] rounded">
           {badge}
         </span>
       )}

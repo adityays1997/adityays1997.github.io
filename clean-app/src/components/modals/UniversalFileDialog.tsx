@@ -100,8 +100,8 @@ export function UniversalFileDialog({
           className="flex items-center justify-between gap-3 px-5 py-3.5"
           style={{
             backgroundColor: 'var(--accent-yellow)',
-            color: '#111111',
-            borderBlockEnd: '2px solid #111111'
+            color: '#1c1238',
+            borderBlockEnd: '2px solid #1c1238'
           }}
         >
           <div className="flex items-center gap-2.5 min-w-0">
@@ -119,7 +119,7 @@ export function UniversalFileDialog({
             type="button"
             onClick={onClose}
             aria-label="Close file router"
-            className="p-1.5 bg-white text-[#111111] border-2 border-[#111111] rounded cursor-pointer"
+            className="p-1.5 bg-white text-[#1c1238] border-2 border-[#1c1238] rounded cursor-pointer"
           >
             <X className="w-4 h-4" aria-hidden="true" />
           </button>
@@ -161,7 +161,7 @@ export function UniversalFileDialog({
               <button
                 type="button"
                 onClick={() => inputRef.current?.click()}
-                className="px-4 py-2 text-xs font-extrabold bg-[#111111] text-white rounded cursor-pointer jk-tactile-sm"
+                className="px-4 py-2 text-xs font-extrabold bg-[#1c1238] text-white rounded cursor-pointer jk-tactile-sm"
               >
                 {t('home.chooseFile')}
               </button>

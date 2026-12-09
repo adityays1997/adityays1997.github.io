@@ -235,7 +235,7 @@ export function TotpGeneratorView() {
                   className={`jk-pill ${
                     verifyResult.valid
                       ? 'jk-pill-mint'
-                      : 'bg-[var(--accent-coral)] text-[#111111]'
+                      : 'bg-[var(--accent-coral)] text-[#1c1238]'
                   }`}
                 >
                   {verifyResult.valid ? (

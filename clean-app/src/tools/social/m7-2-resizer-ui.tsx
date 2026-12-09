@@ -242,7 +242,7 @@ export function SocialImageResizerWorkspace({
         <button
           type="button"
           onClick={() => fileInputRef.current?.click()}
-          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-sky)] text-[#111111] jk-tactile-sm cursor-pointer"
+          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-sky)] text-[#1c1238] jk-tactile-sm cursor-pointer"
           style={{ borderRadius: 'var(--radius-sm)' }}
         >
           <ImagePlus className="w-3.5 h-3.5" aria-hidden="true" />
@@ -341,7 +341,7 @@ export function SocialImageResizerWorkspace({
             data-testid="m72-resizer-zip-btn"
             disabled={activePresets.length === 0 || isExportingZip}
             onClick={() => void handleDownloadZip()}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-mint)] text-[#111111] jk-tactile-sm cursor-pointer disabled:opacity-50"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-mint)] text-[#1c1238] jk-tactile-sm cursor-pointer disabled:opacity-50"
             style={{ borderRadius: 'var(--radius-sm)' }}
           >
             <Archive className="w-3.5 h-3.5" aria-hidden="true" />
@@ -353,7 +353,7 @@ export function SocialImageResizerWorkspace({
       </div>
 
       {errorMsg && (
-        <div className="p-3 bg-[var(--accent-coral)] text-[#111111] text-xs font-bold jk-surface">
+        <div className="p-3 bg-[var(--accent-coral)] text-[#1c1238] text-xs font-bold jk-surface">
           {errorMsg}
         </div>
       )}
@@ -366,7 +366,7 @@ export function SocialImageResizerWorkspace({
             <label
               key={preset.id}
               className={`inline-flex items-center gap-1.5 px-2.5 py-1.5 text-xs font-bold cursor-pointer border border-[var(--ink)] rounded ${
-                checked ? 'bg-[var(--accent-yellow)] text-[#111111]' : 'bg-[var(--bg-subtle)]'
+                checked ? 'bg-[var(--accent-yellow)] text-[#1c1238]' : 'bg-[var(--bg-subtle)]'
               }`}
             >
               <input

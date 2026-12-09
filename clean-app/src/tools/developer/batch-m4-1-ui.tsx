@@ -27,7 +27,7 @@ function ActionBtn({ onClick, disabled, bg = 'bg-[var(--surface)]', children }: 
       type="button"
       onClick={onClick}
       disabled={disabled}
-      className={`px-2.5 py-1.5 text-xs font-bold inline-flex items-center gap-1 ${bg} ${bg !== 'bg-[var(--surface)]' ? 'text-[#111111]' : ''} jk-tactile-sm cursor-pointer disabled:opacity-50`}
+      className={`px-2.5 py-1.5 text-xs font-bold inline-flex items-center gap-1 ${bg} ${bg !== 'bg-[var(--surface)]' ? 'text-[#1c1238]' : ''} jk-tactile-sm cursor-pointer disabled:opacity-50`}
       style={SM_RADIUS}
     >
       {children}
@@ -100,7 +100,7 @@ function AsciiTableView() {
               type="button"
               onClick={() => setCategory(cat)}
               className={`px-2.5 py-1 text-xs font-bold font-mono-jk cursor-pointer jk-tactile-sm ${
-                category === cat ? 'bg-[var(--accent-yellow)] text-[#111111]' : 'bg-[var(--surface)]'
+                category === cat ? 'bg-[var(--accent-yellow)] text-[#1c1238]' : 'bg-[var(--surface)]'
               }`}
               style={SM_RADIUS}
             >
@@ -141,8 +141,8 @@ function AsciiTableView() {
                       type="button"
                       onClick={() => void copyValue(copyTarget, rowKey)}
                       title="Copy symbol"
-                      className="px-2 py-0.5 font-mono-jk font-extrabold bg-[var(--accent-lavender)] text-[#111111] cursor-pointer"
-                      style={{ border: '1.5px solid #111111', borderRadius: '4px' }}
+                      className="px-2 py-0.5 font-mono-jk font-extrabold bg-[var(--accent-lavender)] text-[#1c1238] cursor-pointer"
+                      style={{ border: '1.5px solid #1c1238', borderRadius: '4px' }}
                     >
                       {copiedKey === rowKey ? 'Copied' : row.symbol}
                     </button>
@@ -402,8 +402,8 @@ function ConverterWorkspace({ slug, initialFile, onClearInitialFile }: { slug: s
                   className={`px-3 py-1.5 text-xs font-extrabold cursor-pointer ${
                     direction === dir
                       ? dir === 'encode'
-                        ? 'bg-[var(--accent-yellow)] text-[#111111]'
-                        : 'bg-[var(--accent-mint)] text-[#111111]'
+                        ? 'bg-[var(--accent-yellow)] text-[#1c1238]'
+                        : 'bg-[var(--accent-mint)] text-[#1c1238]'
                       : 'bg-[var(--surface)]'
                   }`}
                   style={{
@@ -563,7 +563,7 @@ function ConverterWorkspace({ slug, initialFile, onClearInitialFile }: { slug: s
             </div>
           </div>
           {error ? (
-            <div role="alert" className="p-3 bg-[var(--accent-coral)] text-[#111111] font-mono-jk text-xs font-bold" style={{ border: '2px solid #111111', ...SM_RADIUS }}>
+            <div role="alert" className="p-3 bg-[var(--accent-coral)] text-[#1c1238] font-mono-jk text-xs font-bold" style={{ border: '2px solid #1c1238', ...SM_RADIUS }}>
               {error}
             </div>
           ) : null}

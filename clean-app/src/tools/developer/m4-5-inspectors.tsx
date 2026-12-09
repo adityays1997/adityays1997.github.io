@@ -88,7 +88,7 @@ export function KeyboardTesterWorkspace() {
         <button
           type="button"
           onClick={handleReset}
-          className="ms-auto inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold bg-[var(--accent-yellow)] text-[#111111] jk-tactile-sm cursor-pointer"
+          className="ms-auto inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold bg-[var(--accent-yellow)] text-[#1c1238] jk-tactile-sm cursor-pointer"
           style={{ borderRadius: 'var(--radius-sm)' }}
         >
           <RotateCcw className="w-3.5 h-3.5" aria-hidden="true" />
@@ -133,9 +133,9 @@ export function KeyboardTesterWorkspace() {
                     }}
                     className={`h-11 px-1.5 flex items-center justify-center font-mono-jk text-xs font-extrabold select-none transition-colors ${
                       isPressed
-                        ? 'bg-[var(--accent-yellow)] text-[#111111]'
+                        ? 'bg-[var(--accent-yellow)] text-[#1c1238]'
                         : isTested
-                          ? 'bg-[var(--accent-mint)] text-[#111111]'
+                          ? 'bg-[var(--accent-mint)] text-[#1c1238]'
                           : 'bg-[var(--surface)] text-[var(--ink)]'
                     }`}
                   >
@@ -213,7 +213,7 @@ export function BrowserInfoWorkspace() {
           <button
             type="button"
             onClick={() => void handleCopy()}
-            className="inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-bold bg-[var(--accent-yellow)] text-[#111111] jk-tactile-sm cursor-pointer"
+            className="inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-bold bg-[var(--accent-yellow)] text-[#1c1238] jk-tactile-sm cursor-pointer"
             style={{ borderRadius: 'var(--radius-sm)' }}
           >
             {copied ? <Check className="w-3.5 h-3.5" aria-hidden="true" /> : <Copy className="w-3.5 h-3.5" aria-hidden="true" />}
@@ -222,7 +222,7 @@ export function BrowserInfoWorkspace() {
           <button
             type="button"
             onClick={() => downloadTextFile(jsonReport, 'browser-info.json', 'application/json')}
-            className="inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-bold bg-[var(--accent-mint)] text-[#111111] jk-tactile-sm cursor-pointer"
+            className="inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-bold bg-[var(--accent-mint)] text-[#1c1238] jk-tactile-sm cursor-pointer"
             style={{ borderRadius: 'var(--radius-sm)' }}
           >
             <Download className="w-3.5 h-3.5" aria-hidden="true" />
@@ -348,7 +348,7 @@ export function UserAgentWorkspace({
         <button
           type="button"
           onClick={() => setUaInput(typeof navigator !== 'undefined' ? navigator.userAgent : USER_AGENT_PRESETS[0].ua)}
-          className="px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[#111111] jk-tactile-sm cursor-pointer"
+          className="px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[#1c1238] jk-tactile-sm cursor-pointer"
           style={{ borderRadius: 'var(--radius-sm)' }}
         >
           My User-Agent
@@ -370,7 +370,7 @@ export function UserAgentWorkspace({
           <button
             type="button"
             onClick={() => void handleCopy()}
-            className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--accent-yellow)] text-[#111111] jk-tactile-sm cursor-pointer"
+            className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--accent-yellow)] text-[#1c1238] jk-tactile-sm cursor-pointer"
             style={{ borderRadius: 'var(--radius-sm)' }}
           >
             {copied ? <Check className="w-3.5 h-3.5" aria-hidden="true" /> : <Copy className="w-3.5 h-3.5" aria-hidden="true" />}
@@ -379,7 +379,7 @@ export function UserAgentWorkspace({
           <button
             type="button"
             onClick={() => downloadTextFile(jsonOutput, 'user-agent-parsed.json', 'application/json')}
-            className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--accent-mint)] text-[#111111] jk-tactile-sm cursor-pointer"
+            className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--accent-mint)] text-[#1c1238] jk-tactile-sm cursor-pointer"
             style={{ borderRadius: 'var(--radius-sm)' }}
           >
             <Download className="w-3.5 h-3.5" aria-hidden="true" />

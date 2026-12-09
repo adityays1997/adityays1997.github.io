@@ -139,7 +139,7 @@ export function RegexLibraryView() {
                 setCustomSample(entry.sample);
               }}
               className={`w-full text-start p-2.5 cursor-pointer jk-tactile-sm ${
-                entry.id === active.id ? 'bg-[var(--accent-yellow)] text-[#111111]' : 'bg-[var(--surface)]'
+                entry.id === active.id ? 'bg-[var(--accent-yellow)] text-[#1c1238]' : 'bg-[var(--surface)]'
               }`}
               style={SM_RADIUS}
             >
@@ -181,7 +181,7 @@ export function RegexLibraryView() {
             <div data-testid="regex-library-preview" className="p-3 bg-[var(--bg-subtle)] font-mono-jk text-xs whitespace-pre-wrap break-words" style={{ border: 'var(--border)', borderRadius: 'var(--radius-sm)' }}>
               {liveTest.segments.map((seg, i) =>
                 seg.isMatch ? (
-                  <mark key={i} className="bg-[var(--accent-mint)] text-[#111111] px-0.5 border border-[#111111] font-bold">
+                  <mark key={i} className="bg-[var(--accent-mint)] text-[#1c1238] px-0.5 border border-[#1c1238] font-bold">
                     {seg.text}
                   </mark>
                 ) : (

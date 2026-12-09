@@ -89,7 +89,7 @@ export function ExifViewerView({ initialFile, onClearInitialFile }: ToolComponen
             <span className="jk-pill bg-[var(--bg-subtle)]">{formatBytes(result.byteLength)}</span>
             <span className="jk-pill jk-pill-mint">{result.totalTags} tags</span>
             {result.gps && (
-              <span data-testid="exif-gps-badge" className="jk-pill bg-[var(--accent-coral)] text-[#111111]">
+              <span data-testid="exif-gps-badge" className="jk-pill bg-[var(--accent-coral)] text-[#1c1238]">
                 <MapPin className="w-3.5 h-3.5" aria-hidden="true" />
                 <span>
                   GPS: {result.gps.latitude.toFixed(5)}, {result.gps.longitude.toFixed(5)}

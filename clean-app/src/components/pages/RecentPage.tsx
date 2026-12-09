@@ -60,8 +60,8 @@ export function RecentPage({ onNavigate }: RecentPageProps) {
                     className="w-7 h-7 inline-flex items-center justify-center"
                     style={{
                       backgroundColor: cat.accentVar,
-                      color: '#111111',
-                      border: '1.5px solid #111111',
+                      color: '#1c1238',
+                      border: '1.5px solid #1c1238',
                       borderRadius: '5px'
                     }}
                   >

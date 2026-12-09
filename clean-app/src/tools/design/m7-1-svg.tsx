@@ -148,7 +148,7 @@ export function SvgSuite({
           <button
             type="button"
             onClick={() => fileRef.current?.click()}
-            className="px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[#111111] jk-tactile-sm cursor-pointer"
+            className="px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[#1c1238] jk-tactile-sm cursor-pointer"
             style={{ borderRadius: 'var(--radius-sm)' }}
           >
             Open SVG File
@@ -219,7 +219,7 @@ export function SvgSuite({
       </div>
 
       {inspection.securityWarnings.length > 0 && (
-        <div className="jk-surface p-3 bg-[var(--accent-yellow)] text-[#111111] text-xs font-bold">
+        <div className="jk-surface p-3 bg-[var(--accent-yellow)] text-[#1c1238] text-xs font-bold">
           Security notice: {inspection.securityWarnings.join(' ')}
         </div>
       )}
@@ -249,7 +249,7 @@ export function SvgSuite({
               <span className="font-bold text-[var(--ink-muted)]">Palette:</span>
               {inspection.colors.map((c) => (
                 <span key={c} className="inline-flex items-center gap-1.5 px-2 py-0.5 bg-[var(--bg-subtle)]" style={{ border: 'var(--border)', borderRadius: '4px' }}>
-                  <span className="w-3 h-3 inline-block border border-[#111111]" style={{ backgroundColor: c }} />
+                  <span className="w-3 h-3 inline-block border border-[#1c1238]" style={{ backgroundColor: c }} />
                   {c}
                 </span>
               ))}
@@ -318,7 +318,7 @@ export function SvgSuite({
                   className="px-3 py-1 text-xs font-extrabold jk-tactile-sm cursor-pointer"
                   style={{
                     backgroundColor: studioTab === id ? 'var(--accent-yellow)' : 'var(--surface)',
-                    color: studioTab === id ? '#111111' : 'var(--ink)',
+                    color: studioTab === id ? '#1c1238' : 'var(--ink)',
                     borderRadius: 'var(--radius-sm)'
                   }}
                 >

@@ -174,8 +174,8 @@ export function CommandPaletteDialog({
                   style={{
                     borderRadius: 'var(--radius-sm)',
                     backgroundColor: selected ? 'var(--accent-yellow)' : 'transparent',
-                    color: selected ? '#111111' : 'var(--ink)',
-                    border: selected ? '2px solid #111111' : '2px solid transparent'
+                    color: selected ? '#1c1238' : 'var(--ink)',
+                    border: selected ? '2px solid #1c1238' : '2px solid transparent'
                   }}
                 >
                   <div className="flex items-center gap-2.5 min-w-0">
@@ -183,8 +183,8 @@ export function CommandPaletteDialog({
                       className="w-6 h-6 shrink-0 inline-flex items-center justify-center"
                       style={{
                         backgroundColor: item.accent,
-                        color: '#111111',
-                        border: '1.5px solid #111111',
+                        color: '#1c1238',
+                        border: '1.5px solid #1c1238',
                         borderRadius: '5px'
                       }}
                     >

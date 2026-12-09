@@ -134,7 +134,7 @@ export function SignaturePadPanel({
           type="button"
           onClick={() => setTab('draw')}
           className={`inline-flex items-center justify-center gap-1 py-1.5 text-[11px] font-bold border-2 border-[var(--ink)] rounded cursor-pointer ${
-            tab === 'draw' ? 'bg-[var(--accent-yellow)] text-[#111111]' : 'bg-[var(--surface)]'
+            tab === 'draw' ? 'bg-[var(--accent-yellow)] text-[#1c1238]' : 'bg-[var(--surface)]'
           }`}
         >
           <PenTool className="w-3 h-3" />
@@ -144,7 +144,7 @@ export function SignaturePadPanel({
           type="button"
           onClick={() => setTab('type')}
           className={`inline-flex items-center justify-center gap-1 py-1.5 text-[11px] font-bold border-2 border-[var(--ink)] rounded cursor-pointer ${
-            tab === 'type' ? 'bg-[var(--accent-yellow)] text-[#111111]' : 'bg-[var(--surface)]'
+            tab === 'type' ? 'bg-[var(--accent-yellow)] text-[#1c1238]' : 'bg-[var(--surface)]'
           }`}
         >
           <Type className="w-3 h-3" />
@@ -154,7 +154,7 @@ export function SignaturePadPanel({
           type="button"
           onClick={() => setTab('upload')}
           className={`inline-flex items-center justify-center gap-1 py-1.5 text-[11px] font-bold border-2 border-[var(--ink)] rounded cursor-pointer ${
-            tab === 'upload' ? 'bg-[var(--accent-yellow)] text-[#111111]' : 'bg-[var(--surface)]'
+            tab === 'upload' ? 'bg-[var(--accent-yellow)] text-[#1c1238]' : 'bg-[var(--surface)]'
           }`}
         >
           <Upload className="w-3 h-3" />
@@ -172,7 +172,7 @@ export function SignaturePadPanel({
             onPointerDown={onPointerDown}
             onPointerMove={onPointerMove}
             onPointerUp={onPointerUp}
-            className="w-full h-28 bg-white border-2 border-[#111111] rounded cursor-crosshair touch-none"
+            className="w-full h-28 bg-white border-2 border-[#1c1238] rounded cursor-crosshair touch-none"
           />
           <div className="flex gap-2">
             <button
@@ -188,7 +188,7 @@ export function SignaturePadPanel({
               type="button"
               disabled={!hasInk}
               onClick={() => void saveDrawnSignature()}
-              className="flex-1 py-1 text-xs font-extrabold bg-[var(--accent-mint)] text-[#111111] jk-tactile-sm cursor-pointer disabled:opacity-50"
+              className="flex-1 py-1 text-xs font-extrabold bg-[var(--accent-mint)] text-[#1c1238] jk-tactile-sm cursor-pointer disabled:opacity-50"
               style={{ borderRadius: 'var(--radius-sm)' }}
             >
               Use Drawn Signature
@@ -221,7 +221,7 @@ export function SignaturePadPanel({
             type="button"
             disabled={!typedName.trim()}
             onClick={() => void saveTypedSignature()}
-            className="w-full py-1.5 text-xs font-extrabold bg-[var(--accent-mint)] text-[#111111] jk-tactile-sm cursor-pointer disabled:opacity-50"
+            className="w-full py-1.5 text-xs font-extrabold bg-[var(--accent-mint)] text-[#1c1238] jk-tactile-sm cursor-pointer disabled:opacity-50"
             style={{ borderRadius: 'var(--radius-sm)' }}
           >
             Generate &amp; Use Signature
@@ -254,8 +254,8 @@ export function SignaturePadPanel({
       )}
 
       {activeSignature && (
-        <div className="p-2 bg-white border-2 border-[#111111] rounded space-y-1">
-          <div className="text-[10px] font-mono-jk font-bold text-[#111111] uppercase">
+        <div className="p-2 bg-white border-2 border-[#1c1238] rounded space-y-1">
+          <div className="text-[10px] font-mono-jk font-bold text-[#1c1238] uppercase">
             Active: {activeSignature.label}
           </div>
           <img

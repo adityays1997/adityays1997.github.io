@@ -54,7 +54,7 @@ export function M82ExtractPanel(props: {
                 onClick={() => onChange({ paletteAlgo: a.id })}
                 className={`px-2 py-1.5 text-xs font-bold jk-tactile-sm cursor-pointer ${
                   params.paletteAlgo === a.id
-                    ? 'bg-[var(--accent-yellow)] text-[#111111]'
+                    ? 'bg-[var(--accent-yellow)] text-[#1c1238]'
                     : 'bg-[var(--surface)]'
                 }`}
                 style={{ borderRadius: 'var(--radius-sm)' }}
@@ -125,7 +125,7 @@ export function M82ExtractPanel(props: {
           <button
             type="button"
             onClick={downloadJson}
-            className="inline-flex items-center justify-center gap-1.5 px-2.5 py-1.5 text-xs font-bold bg-[var(--accent-mint)] text-[#111111] jk-tactile-sm cursor-pointer"
+            className="inline-flex items-center justify-center gap-1.5 px-2.5 py-1.5 text-xs font-bold bg-[var(--accent-mint)] text-[#1c1238] jk-tactile-sm cursor-pointer"
             style={{ borderRadius: 'var(--radius-sm)' }}
           >
             <Download className="w-3.5 h-3.5" />
@@ -283,7 +283,7 @@ export function M82ExtractPanel(props: {
               onClick={() => onChange({ sigInkHex: opt.val })}
               className={`px-2 py-1.5 text-xs font-bold jk-tactile-sm cursor-pointer ${
                 params.sigInkHex === opt.val
-                  ? 'bg-[var(--accent-yellow)] text-[#111111]'
+                  ? 'bg-[var(--accent-yellow)] text-[#1c1238]'
                   : 'bg-[var(--surface)]'
               }`}
               style={{ borderRadius: 'var(--radius-sm)' }}

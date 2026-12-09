@@ -88,11 +88,11 @@ export function MetricCard({
     <div
       data-testid={primary ? 'm55-primary-output' : undefined}
       className="p-3.5 jk-surface space-y-1"
-      style={accent ? { backgroundColor: accent, color: '#111111', border: 'var(--border-on-accent)' } : undefined}
+      style={accent ? { backgroundColor: accent, color: '#1c1238', border: 'var(--border-on-accent)' } : undefined}
     >
       <div
         className="font-mono-jk text-[11px] font-extrabold uppercase tracking-wide"
-        style={accent ? { color: '#111111', opacity: 0.78 } : { color: 'var(--ink-muted)' }}
+        style={accent ? { color: '#1c1238', opacity: 0.78 } : { color: 'var(--ink-muted)' }}
       >
         {label}
       </div>
@@ -102,7 +102,7 @@ export function MetricCard({
       {sub && (
         <div
           className="text-xs font-semibold"
-          style={accent ? { color: '#111111', opacity: 0.85 } : { color: 'var(--ink-muted)' }}
+          style={accent ? { color: '#1c1238', opacity: 0.85 } : { color: 'var(--ink-muted)' }}
         >
           {sub}
         </div>
@@ -137,7 +137,7 @@ export function ScenarioTable({
             type="button"
             data-testid="m55-export-csv"
             onClick={onExportCsv}
-            className="px-2.5 py-1 text-xs font-bold bg-[var(--accent-mint)] text-[#111111] jk-tactile-sm cursor-pointer"
+            className="px-2.5 py-1 text-xs font-bold bg-[var(--accent-mint)] text-[#1c1238] jk-tactile-sm cursor-pointer"
             style={{ borderRadius: 'var(--radius-sm)' }}
           >
             Export CSV

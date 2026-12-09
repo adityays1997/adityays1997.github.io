@@ -228,7 +228,7 @@ export function PdfRedactTool({
       />
 
       {pdf.error && (
-        <div className="p-3 bg-[var(--accent-coral)] text-[#111111] jk-surface text-xs font-bold">
+        <div className="p-3 bg-[var(--accent-coral)] text-[#1c1238] jk-surface text-xs font-bold">
           {pdf.error}
         </div>
       )}
@@ -244,7 +244,7 @@ export function PdfRedactTool({
           {/* Interactive Page Viewer + Redaction Overlay */}
           <div className="p-4 bg-[var(--bg-subtle)] jk-surface overflow-auto flex justify-center">
             <div
-              className="relative inline-block border-2 border-[#111111] shadow-[4px_4px_0_#111111] cursor-crosshair touch-none"
+              className="relative inline-block border-2 border-[#1c1238] shadow-[4px_4px_0_#1c1238] cursor-crosshair touch-none"
               style={{ width: pageDims.width, height: pageDims.height }}
               data-testid="pdf-redact-stage"
               onPointerDown={onPointerDown}
@@ -286,7 +286,7 @@ export function PdfRedactTool({
                     width: `${draftBox.width * 100}%`,
                     height: `${draftBox.height * 100}%`,
                     backgroundColor: fillColor === 'white' ? 'rgba(255,255,255,0.85)' : 'rgba(0,0,0,0.75)',
-                    border: '2px dashed #ffd84d',
+                    border: '2px dashed #b79cff',
                     pointerEvents: 'none'
                   }}
                 />
@@ -322,7 +322,7 @@ export function PdfRedactTool({
                   type="button"
                   disabled={busy || !searchQuery.trim()}
                   onClick={() => void handleFindAndMark()}
-                  className="inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[#111111] jk-tactile-sm cursor-pointer shrink-0 disabled:opacity-50"
+                  className="inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[#1c1238] jk-tactile-sm cursor-pointer shrink-0 disabled:opacity-50"
                   style={{ borderRadius: 'var(--radius-sm)' }}
                 >
                   <Search className="w-3.5 h-3.5" />
@@ -457,7 +457,7 @@ export function PdfRedactTool({
               type="button"
               disabled={busy || rects.length === 0}
               onClick={() => void handleExportRedacted()}
-              className="w-full py-2.5 text-xs font-extrabold bg-[var(--accent-mint)] text-[#111111] jk-tactile-sm cursor-pointer disabled:opacity-50"
+              className="w-full py-2.5 text-xs font-extrabold bg-[var(--accent-mint)] text-[#1c1238] jk-tactile-sm cursor-pointer disabled:opacity-50"
               style={{ borderRadius: 'var(--radius-sm)' }}
             >
               {busy ? 'Rasterizing & Baking…' : 'Export Secure Redacted PDF'}
@@ -466,7 +466,7 @@ export function PdfRedactTool({
             {verificationMsg && (
               <div
                 data-testid="pdf-redact-status"
-                className="p-2.5 bg-[var(--accent-yellow)] text-[#111111] border-2 border-[#111111] rounded text-xs font-bold flex items-start gap-2"
+                className="p-2.5 bg-[var(--accent-yellow)] text-[#1c1238] border-2 border-[#1c1238] rounded text-xs font-bold flex items-start gap-2"
               >
                 <ShieldCheck className="w-4 h-4 shrink-0 mt-0.5" />
                 <span>{verificationMsg}</span>

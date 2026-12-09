@@ -29,7 +29,7 @@ const PERM_LABELS: Array<{ key: keyof PdfPermissionsOptions; label: string }> = 
   { key: 'allowAssembly', label: 'Page Assembly' }
 ];
 
-const BTN_PRIMARY = 'inline-flex items-center gap-1.5 px-4 py-2 text-xs font-extrabold bg-[var(--accent-yellow)] text-[#111111] jk-tactile-sm cursor-pointer disabled:opacity-50';
+const BTN_PRIMARY = 'inline-flex items-center gap-1.5 px-4 py-2 text-xs font-extrabold bg-[var(--accent-yellow)] text-[#1c1238] jk-tactile-sm cursor-pointer disabled:opacity-50';
 const SM = { borderRadius: 'var(--radius-sm)' } as const;
 const deriveName = (fileName: string, suffix: string) => `${(fileName || 'document.pdf').replace(/\.pdf$/i, '')}-${suffix}.pdf`;
 
@@ -75,7 +75,7 @@ function PermissionGrid({ perms, onChange }: { perms: PdfPermissionsOptions; onC
     <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
       {PERM_LABELS.map(({ key, label }) => (
         <label key={key} className="flex items-center gap-2 p-2 bg-[var(--bg-subtle)] text-xs font-bold cursor-pointer select-none" style={{ border: 'var(--border)', ...SM }}>
-          <input type="checkbox" checked={perms[key]} onChange={(e) => onChange({ ...perms, [key]: e.target.checked })} className="w-3.5 h-3.5 accent-[#111111]" />
+          <input type="checkbox" checked={perms[key]} onChange={(e) => onChange({ ...perms, [key]: e.target.checked })} className="w-3.5 h-3.5 accent-[#1c1238]" />
           <span className="truncate">{label}</span>
         </label>
       ))}
@@ -90,7 +90,7 @@ function MetricRow({ items, cols = 'grid-cols-1 sm:grid-cols-3' }: {
   return (
     <div className={`grid ${cols} gap-3`}>
       {items.map((m) => (
-        <div key={m.label} className="p-3 jk-surface" style={m.accent ? { backgroundColor: m.accent, color: '#111111' } : undefined}>
+        <div key={m.label} className="p-3 jk-surface" style={m.accent ? { backgroundColor: m.accent, color: '#1c1238' } : undefined}>
           <div className="font-mono-jk text-[10px] font-bold uppercase opacity-75">{m.label}</div>
           <div className="text-sm font-extrabold font-mono-jk truncate mt-0.5">{m.value}</div>
         </div>
@@ -154,7 +154,7 @@ function CryptoShell({
         onDownload={onDownload}
         downloadLabel={downloadLabel}
       />
-      {pdf.error && <div className="p-3 bg-[var(--accent-coral)] text-[#111111] jk-surface text-xs font-bold">{pdf.error}</div>}
+      {pdf.error && <div className="p-3 bg-[var(--accent-coral)] text-[#1c1238] jk-surface text-xs font-bold">{pdf.error}</div>}
       {!activeBytes ? (
         <EmptyPdfDropPrompt
           onPickFile={pdf.loadFromFile}
@@ -382,25 +382,25 @@ export function PdfCompressTool({ initialFile, onClearInitialFile }: PdfToolProp
         <div className="p-4 bg-[var(--surface)] jk-surface space-y-4">
           <div className="flex flex-wrap gap-2">
             {([['lossless', 'Lossless (Object Streams)'], ['ebook', 'eBook (150 DPI)'], ['screen', 'Screen (72 DPI)']] as const).map(([id, label]) => (
-              <button key={id} type="button" onClick={() => selectPreset(id)} className={`px-3 py-1.5 text-xs font-extrabold jk-tactile-sm cursor-pointer ${preset === id ? 'bg-[var(--accent-yellow)] text-[#111111]' : 'bg-[var(--bg-subtle)]'}`} style={SM}>
+              <button key={id} type="button" onClick={() => selectPreset(id)} className={`px-3 py-1.5 text-xs font-extrabold jk-tactile-sm cursor-pointer ${preset === id ? 'bg-[var(--accent-yellow)] text-[#1c1238]' : 'bg-[var(--bg-subtle)]'}`} style={SM}>
                 {label}
               </button>
             ))}
           </div>
           {preset === 'lossless' ? (
             <label className="inline-flex items-center gap-2 text-xs font-bold cursor-pointer">
-              <input type="checkbox" checked={pruneMetadata} onChange={(e) => setPruneMetadata(e.target.checked)} className="w-4 h-4 accent-[#111111]" />
+              <input type="checkbox" checked={pruneMetadata} onChange={(e) => setPruneMetadata(e.target.checked)} className="w-4 h-4 accent-[#1c1238]" />
               <span>Prune XMP /Metadata stream for extra savings</span>
             </label>
           ) : (
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <label className="space-y-1 text-xs font-bold">
                 <div className="flex justify-between font-mono-jk"><span>Target DPI</span><span>{dpi} DPI</span></div>
-                <input type="range" min={60} max={240} step={6} value={dpi} onChange={(e) => setDpi(Number(e.target.value))} className="w-full accent-[#111111]" />
+                <input type="range" min={60} max={240} step={6} value={dpi} onChange={(e) => setDpi(Number(e.target.value))} className="w-full accent-[#1c1238]" />
               </label>
               <label className="space-y-1 text-xs font-bold">
                 <div className="flex justify-between font-mono-jk"><span>JPEG Quality</span><span>{Math.round(quality * 100)}%</span></div>
-                <input type="range" min={0.3} max={0.95} step={0.05} value={quality} onChange={(e) => setQuality(Number(e.target.value))} className="w-full accent-[#111111]" />
+                <input type="range" min={0.3} max={0.95} step={0.05} value={quality} onChange={(e) => setQuality(Number(e.target.value))} className="w-full accent-[#1c1238]" />
               </label>
             </div>
           )}
@@ -541,7 +541,7 @@ export function PdfAttachmentsTool({ initialFile, onClearInitialFile }: PdfToolP
                     <div className="font-mono-jk text-[11px] text-[var(--ink-muted)]">{item.mimeType} · {formatBytes(item.sizeBytes)}{item.description ? ` · ${item.description}` : ''}</div>
                   </div>
                 </div>
-                <button type="button" onClick={() => downloadBytes(item.bytes, item.name, item.mimeType)} className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-mint)] text-[#111111] jk-tactile-sm cursor-pointer" style={SM}>
+                <button type="button" onClick={() => downloadBytes(item.bytes, item.name, item.mimeType)} className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-mint)] text-[#1c1238] jk-tactile-sm cursor-pointer" style={SM}>
                   <Download className="w-3.5 h-3.5" /><span>Extract</span>
                 </button>
               </div>

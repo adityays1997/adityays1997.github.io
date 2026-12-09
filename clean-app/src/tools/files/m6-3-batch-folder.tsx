@@ -75,13 +75,13 @@ export function FileSizeAnalyzerTool({ initialFile, onClearInitialFile }: { init
       />
 
       <div className="p-4 jk-surface flex flex-wrap items-center gap-2.5">
-        <button type="button" onClick={() => filesRef.current?.click()} className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-mint)] text-[#111111] jk-tactile-sm cursor-pointer" style={{ borderRadius: 'var(--radius-sm)' }}>
+        <button type="button" onClick={() => filesRef.current?.click()} className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-mint)] text-[#1c1238] jk-tactile-sm cursor-pointer" style={{ borderRadius: 'var(--radius-sm)' }}>
           <FileUp className="w-3.5 h-3.5" aria-hidden="true" /><span>Add Files</span>
         </button>
-        <button type="button" onClick={() => folderRef.current?.click()} className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold bg-[var(--accent-sky)] text-[#111111] jk-tactile-sm cursor-pointer" style={{ borderRadius: 'var(--radius-sm)' }}>
+        <button type="button" onClick={() => folderRef.current?.click()} className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold bg-[var(--accent-sky)] text-[#1c1238] jk-tactile-sm cursor-pointer" style={{ borderRadius: 'var(--radius-sm)' }}>
           <FolderUp className="w-3.5 h-3.5" aria-hidden="true" /><span>Scan Folder</span>
         </button>
-        <button type="button" onClick={loadSample} className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[#111111] jk-tactile-sm cursor-pointer" style={{ borderRadius: 'var(--radius-sm)' }}>
+        <button type="button" onClick={loadSample} className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[#1c1238] jk-tactile-sm cursor-pointer" style={{ borderRadius: 'var(--radius-sm)' }}>
           <Play className="w-3.5 h-3.5" aria-hidden="true" /><span>Load Sample Dataset</span>
         </button>
         {items.length > 0 && (
@@ -228,13 +228,13 @@ export function FolderInspectorTool({ initialFile, onClearInitialFile }: { initi
       />
 
       <div className="p-4 jk-surface flex flex-wrap items-center gap-2.5">
-        <button type="button" onClick={() => folderRef.current?.click()} className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-mint)] text-[#111111] jk-tactile-sm cursor-pointer" style={{ borderRadius: 'var(--radius-sm)' }}>
+        <button type="button" onClick={() => folderRef.current?.click()} className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-mint)] text-[#1c1238] jk-tactile-sm cursor-pointer" style={{ borderRadius: 'var(--radius-sm)' }}>
           <FolderUp className="w-3.5 h-3.5" aria-hidden="true" /><span>Choose Folder</span>
         </button>
-        <button type="button" onClick={() => filesRef.current?.click()} className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold bg-[var(--accent-sky)] text-[#111111] jk-tactile-sm cursor-pointer" style={{ borderRadius: 'var(--radius-sm)' }}>
+        <button type="button" onClick={() => filesRef.current?.click()} className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold bg-[var(--accent-sky)] text-[#1c1238] jk-tactile-sm cursor-pointer" style={{ borderRadius: 'var(--radius-sm)' }}>
           <FileUp className="w-3.5 h-3.5" aria-hidden="true" /><span>Add Files</span>
         </button>
-        <button type="button" onClick={loadSampleTree} className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[#111111] jk-tactile-sm cursor-pointer" style={{ borderRadius: 'var(--radius-sm)' }}>
+        <button type="button" onClick={loadSampleTree} className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[#1c1238] jk-tactile-sm cursor-pointer" style={{ borderRadius: 'var(--radius-sm)' }}>
           <Play className="w-3.5 h-3.5" aria-hidden="true" /><span>Load Sample Tree</span>
         </button>
 

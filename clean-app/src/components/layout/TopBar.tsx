@@ -113,7 +113,7 @@ export function TopBar({
 
         <span className="jk-pill jk-pill-mint" title="100% local execution">
           <span
-            className="w-2 h-2 rounded-full bg-[#111111] inline-block"
+            className="w-2 h-2 rounded-full bg-[#1c1238] inline-block"
             aria-hidden="true"
           />
           <span>{t('topBar.localPill')}</span>

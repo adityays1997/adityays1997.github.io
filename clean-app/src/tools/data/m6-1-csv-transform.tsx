@@ -263,7 +263,7 @@ export function CsvTransformTools({ tool, initialFile, onClearInitialFile }: Too
           <button
             type="button"
             onClick={() => setInput(SAMPLE_TRANSFORM_CSV)}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-lavender)] text-[#111111] jk-tactile-sm cursor-pointer"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-lavender)] text-[#1c1238] jk-tactile-sm cursor-pointer"
             style={{ borderRadius: 'var(--radius-sm)' }}
           >
             <Play className="w-3.5 h-3.5" aria-hidden="true" />
@@ -441,7 +441,7 @@ export function CsvTransformTools({ tool, initialFile, onClearInitialFile }: Too
                   type="button"
                   onClick={() => toggleCol(h)}
                   className={`px-2 py-0.5 text-[11px] font-mono-jk font-bold cursor-pointer ${
-                    active ? 'bg-[var(--accent-yellow)] text-[#111111]' : 'bg-[var(--bg-subtle)]'
+                    active ? 'bg-[var(--accent-yellow)] text-[#1c1238]' : 'bg-[var(--bg-subtle)]'
                   }`}
                   style={{ border: '1.5px solid var(--ink)', borderRadius: 'var(--radius-sm)' }}
                 >
@@ -476,7 +476,7 @@ export function CsvTransformTools({ tool, initialFile, onClearInitialFile }: Too
                 type="button"
                 onClick={() => void handleCopy()}
                 disabled={!result.output}
-                className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--accent-yellow)] text-[#111111] jk-tactile-sm cursor-pointer disabled:opacity-45"
+                className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--accent-yellow)] text-[#1c1238] jk-tactile-sm cursor-pointer disabled:opacity-45"
                 style={{ borderRadius: 'var(--radius-sm)' }}
               >
                 {copied ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
@@ -486,7 +486,7 @@ export function CsvTransformTools({ tool, initialFile, onClearInitialFile }: Too
                 type="button"
                 onClick={handleDownload}
                 disabled={!result.output}
-                className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--accent-mint)] text-[#111111] jk-tactile-sm cursor-pointer disabled:opacity-45"
+                className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--accent-mint)] text-[#1c1238] jk-tactile-sm cursor-pointer disabled:opacity-45"
                 style={{ borderRadius: 'var(--radius-sm)' }}
               >
                 <Download className="w-3.5 h-3.5" />

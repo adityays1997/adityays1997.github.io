@@ -28,7 +28,7 @@ export function M82FiltersPanel(props: {
                   type="button"
                   onClick={() => onChange({ blurMethod: m })}
                   className={`px-2.5 py-1.5 text-xs font-bold uppercase jk-tactile-sm cursor-pointer ${
-                    params.blurMethod === m ? 'bg-[var(--accent-yellow)] text-[#111111]' : 'bg-[var(--surface)]'
+                    params.blurMethod === m ? 'bg-[var(--accent-yellow)] text-[#1c1238]' : 'bg-[var(--surface)]'
                   }`}
                   style={{ borderRadius: 'var(--radius-sm)' }}
                 >
@@ -327,7 +327,7 @@ export function M82FiltersPanel(props: {
                 type="button"
                 onClick={() => onChange({ solarizeMode: mode })}
                 className={`px-2 py-1.5 text-xs font-bold uppercase jk-tactile-sm cursor-pointer ${
-                  params.solarizeMode === mode ? 'bg-[var(--accent-yellow)] text-[#111111]' : 'bg-[var(--surface)]'
+                  params.solarizeMode === mode ? 'bg-[var(--accent-yellow)] text-[#1c1238]' : 'bg-[var(--surface)]'
                 }`}
                 style={{ borderRadius: 'var(--radius-sm)' }}
               >

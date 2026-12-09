@@ -147,7 +147,7 @@ export function ImageViewerTool({
       </div>
 
       {error && (
-        <div className="p-3 bg-[var(--accent-coral)] text-[#111111] font-bold text-xs rounded border-2 border-[#111111]">
+        <div className="p-3 bg-[var(--accent-coral)] text-[#1c1238] font-bold text-xs rounded border-2 border-[#1c1238]">
           {error}
         </div>
       )}
@@ -175,7 +175,7 @@ export function ImageViewerTool({
             }}
           />
         ) : (
-          <div className="text-center space-y-1 text-xs font-semibold text-[#4a4740]">
+          <div className="text-center space-y-1 text-xs font-semibold text-[#574d72]">
             <Maximize2 className="w-6 h-6 mx-auto opacity-60" aria-hidden="true" />
             <div>Open an image or click Load Sample Image to pan, zoom, and inspect transparency</div>
           </div>
@@ -245,7 +245,7 @@ export function ImageDimensionsTool({
       />
 
       {error && (
-        <div className="p-3 bg-[var(--accent-coral)] text-[#111111] font-bold text-xs rounded border-2 border-[#111111]">
+        <div className="p-3 bg-[var(--accent-coral)] text-[#1c1238] font-bold text-xs rounded border-2 border-[#1c1238]">
           {error}
         </div>
       )}
@@ -260,7 +260,7 @@ export function ImageDimensionsTool({
             <button
               type="button"
               onClick={() => void copyJson()}
-              className="inline-flex items-center justify-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[#111111] jk-tactile-sm cursor-pointer"
+              className="inline-flex items-center justify-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[#1c1238] jk-tactile-sm cursor-pointer"
               style={{ borderRadius: 'var(--radius-sm)' }}
             >
               {copied ? <Check className="w-3.5 h-3.5" aria-hidden="true" /> : <Copy className="w-3.5 h-3.5" aria-hidden="true" />}
@@ -405,7 +405,7 @@ export function ImageSplitTool({
                 'application/zip'
               )
             }
-            className="ms-auto inline-flex items-center gap-1.5 px-3.5 py-1.5 text-xs font-extrabold bg-[var(--accent-mint)] text-[#111111] jk-tactile-sm cursor-pointer"
+            className="ms-auto inline-flex items-center gap-1.5 px-3.5 py-1.5 text-xs font-extrabold bg-[var(--accent-mint)] text-[#1c1238] jk-tactile-sm cursor-pointer"
             style={{ borderRadius: 'var(--radius-sm)' }}
           >
             <Download className="w-3.5 h-3.5" aria-hidden="true" />
@@ -415,7 +415,7 @@ export function ImageSplitTool({
       </div>
 
       {error && (
-        <div className="p-3 bg-[var(--accent-coral)] text-[#111111] font-bold text-xs rounded border-2 border-[#111111]">
+        <div className="p-3 bg-[var(--accent-coral)] text-[#1c1238] font-bold text-xs rounded border-2 border-[#1c1238]">
           {error}
         </div>
       )}

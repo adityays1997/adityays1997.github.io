@@ -21,6 +21,7 @@
   "dependencies": {
     "@fontsource-variable/jetbrains-mono": "latest",
     "@fontsource-variable/noto-sans": "latest",
+    "@fontsource-variable/plus-jakarta-sans": "^5.3.1",
     "@fontsource-variable/space-grotesk": "latest",
     "@pdfsmaller/pdf-encrypt-lite": "latest",
     "@siglum/engine": "latest",

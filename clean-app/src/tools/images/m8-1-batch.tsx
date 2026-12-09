@@ -144,7 +144,7 @@ export function SpriteSheetTool({
           <button
             type="button"
             onClick={() => triggerDownloadBytes(sheet.bytes, 'sprite-sheet.png', 'image/png')}
-            className="ms-auto inline-flex items-center gap-1.5 px-3.5 py-1.5 text-xs font-extrabold bg-[var(--accent-mint)] text-[#111111] jk-tactile-sm cursor-pointer"
+            className="ms-auto inline-flex items-center gap-1.5 px-3.5 py-1.5 text-xs font-extrabold bg-[var(--accent-mint)] text-[#1c1238] jk-tactile-sm cursor-pointer"
             style={{ borderRadius: 'var(--radius-sm)' }}
           >
             <Download className="w-3.5 h-3.5" aria-hidden="true" />
@@ -154,7 +154,7 @@ export function SpriteSheetTool({
       </div>
 
       {error && (
-        <div className="p-3 bg-[var(--accent-coral)] text-[#111111] font-bold text-xs rounded border-2 border-[#111111]">
+        <div className="p-3 bg-[var(--accent-coral)] text-[#1c1238] font-bold text-xs rounded border-2 border-[#1c1238]">
           {error}
         </div>
       )}
@@ -166,7 +166,7 @@ export function SpriteSheetTool({
             {sheet ? (
               <img src={sheet.previewUrl} alt="Generated sprite sheet" className="max-h-72 max-w-full object-contain" />
             ) : (
-              <span className="text-xs text-[#4a4740]">Add sprites or click Load Sample Image</span>
+              <span className="text-xs text-[#574d72]">Add sprites or click Load Sample Image</span>
             )}
           </div>
         </div>
@@ -182,7 +182,7 @@ export function SpriteSheetTool({
                   setCopiedCss(true);
                   setTimeout(() => setCopiedCss(false), 1500);
                 }}
-                className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--accent-yellow)] text-[#111111] jk-tactile-sm cursor-pointer"
+                className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--accent-yellow)] text-[#1c1238] jk-tactile-sm cursor-pointer"
                 style={{ borderRadius: 'var(--radius-sm)' }}
               >
                 {copiedCss ? <Check className="w-3 h-3" aria-hidden="true" /> : <Copy className="w-3 h-3" aria-hidden="true" />}
@@ -411,7 +411,7 @@ export function BatchImagePipelineTool({
           type="button"
           disabled={items.length === 0 || busy}
           onClick={() => void runBatch()}
-          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-sky)] text-[#111111] jk-tactile-sm cursor-pointer disabled:opacity-45"
+          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-sky)] text-[#1c1238] jk-tactile-sm cursor-pointer disabled:opacity-45"
           style={{ borderRadius: 'var(--radius-sm)' }}
         >
           {busy ? <RefreshCw className="w-3.5 h-3.5 animate-spin" aria-hidden="true" /> : <Play className="w-3.5 h-3.5" aria-hidden="true" />}
@@ -428,7 +428,7 @@ export function BatchImagePipelineTool({
                 'application/zip'
               )
             }
-            className="ms-auto inline-flex items-center gap-1.5 px-3.5 py-1.5 text-xs font-extrabold bg-[var(--accent-mint)] text-[#111111] jk-tactile-sm cursor-pointer"
+            className="ms-auto inline-flex items-center gap-1.5 px-3.5 py-1.5 text-xs font-extrabold bg-[var(--accent-mint)] text-[#1c1238] jk-tactile-sm cursor-pointer"
             style={{ borderRadius: 'var(--radius-sm)' }}
           >
             <Download className="w-3.5 h-3.5" aria-hidden="true" />
@@ -438,7 +438,7 @@ export function BatchImagePipelineTool({
       </div>
 
       {error && (
-        <div className="p-3 bg-[var(--accent-coral)] text-[#111111] font-bold text-xs rounded border-2 border-[#111111]">
+        <div className="p-3 bg-[var(--accent-coral)] text-[#1c1238] font-bold text-xs rounded border-2 border-[#1c1238]">
           {error}
         </div>
       )}

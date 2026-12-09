@@ -236,7 +236,7 @@ export function CsvInspectTools({ tool, initialFile, onClearInitialFile }: ToolC
         <button
           type="button"
           onClick={() => setInput(tool.slug === 'tsv-to-csv' ? SAMPLE_TSV : SAMPLE_CSV)}
-          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-lavender)] text-[#111111] jk-tactile-sm cursor-pointer"
+          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-lavender)] text-[#1c1238] jk-tactile-sm cursor-pointer"
           style={{ borderRadius: 'var(--radius-sm)' }}
         >
           <Play className="w-3.5 h-3.5" aria-hidden="true" />
@@ -380,7 +380,7 @@ export function CsvInspectTools({ tool, initialFile, onClearInitialFile }: ToolC
         <div
           role="status"
           className={`p-3 jk-surface flex items-center gap-2.5 text-sm font-bold ${
-            validation.valid ? 'bg-[var(--accent-mint)] text-[#111111]' : 'bg-[var(--accent-coral)] text-[#111111]'
+            validation.valid ? 'bg-[var(--accent-mint)] text-[#1c1238]' : 'bg-[var(--accent-coral)] text-[#1c1238]'
           }`}
         >
           {validation.valid ? <CheckCircle2 className="w-5 h-5 shrink-0" /> : <AlertTriangle className="w-5 h-5 shrink-0" />}
@@ -421,7 +421,7 @@ export function CsvInspectTools({ tool, initialFile, onClearInitialFile }: ToolC
                 type="button"
                 onClick={() => void handleCopy()}
                 disabled={!transformed.output}
-                className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--accent-yellow)] text-[#111111] jk-tactile-sm cursor-pointer disabled:opacity-45"
+                className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--accent-yellow)] text-[#1c1238] jk-tactile-sm cursor-pointer disabled:opacity-45"
                 style={{ borderRadius: 'var(--radius-sm)' }}
               >
                 {copied ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
@@ -431,7 +431,7 @@ export function CsvInspectTools({ tool, initialFile, onClearInitialFile }: ToolC
                 type="button"
                 onClick={handleDownload}
                 disabled={!transformed.output}
-                className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--accent-mint)] text-[#111111] jk-tactile-sm cursor-pointer disabled:opacity-45"
+                className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--accent-mint)] text-[#1c1238] jk-tactile-sm cursor-pointer disabled:opacity-45"
                 style={{ borderRadius: 'var(--radius-sm)' }}
               >
                 <Download className="w-3.5 h-3.5" />
@@ -464,7 +464,7 @@ export function CsvInspectTools({ tool, initialFile, onClearInitialFile }: ToolC
                       {analysis.columns.map((c) => (
                         <tr key={c.index}>
                           <td className="p-2 border border-[var(--ink)]/30 font-bold">{c.name}</td>
-                          <td className="p-2 border border-[var(--ink)]/30"><span className="px-1.5 py-0.5 bg-[var(--accent-lime)] text-[#111111] rounded font-bold">{c.inferredType}</span></td>
+                          <td className="p-2 border border-[var(--ink)]/30"><span className="px-1.5 py-0.5 bg-[var(--accent-lime)] text-[#1c1238] rounded font-bold">{c.inferredType}</span></td>
                           <td className="p-2 border border-[var(--ink)]/30 text-end">{c.nullCount} ({c.nullPct.toFixed(0)}%)</td>
                           <td className="p-2 border border-[var(--ink)]/30 text-end">{c.uniqueCount}</td>
                           <td className="p-2 border border-[var(--ink)]/30">

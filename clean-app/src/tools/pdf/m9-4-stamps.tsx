@@ -52,7 +52,7 @@ function PositionGrid({ value, onChange }: { value: StampPosition; onChange: (po
             aria-pressed={value === p.id}
             onClick={() => onChange(p.id)}
             className={`py-1.5 text-[11px] font-bold border-2 border-[var(--ink)] rounded cursor-pointer ${
-              value === p.id ? 'bg-[var(--accent-yellow)] text-[#111111]' : 'bg-[var(--bg-subtle)]'
+              value === p.id ? 'bg-[var(--accent-yellow)] text-[#1c1238]' : 'bg-[var(--bg-subtle)]'
             }`}
           >
             {p.label}
@@ -274,7 +274,7 @@ export function PdfStampTool({ variant, initialFile, onClearInitialFile }: Stamp
       />
 
       {pdf.error && (
-        <div className="p-3 bg-[var(--accent-coral)] text-[#111111] jk-surface text-xs font-bold">{pdf.error}</div>
+        <div className="p-3 bg-[var(--accent-coral)] text-[#1c1238] jk-surface text-xs font-bold">{pdf.error}</div>
       )}
 
       {!pdf.bytes ? (
@@ -287,7 +287,7 @@ export function PdfStampTool({ variant, initialFile, onClearInitialFile }: Stamp
               <span className="jk-pill bg-[var(--bg-subtle)]">{previewBusy ? 'Rendering…' : 'Synced to PDF bytes'}</span>
             </div>
             <div className="p-4 bg-[var(--bg-subtle)] jk-surface overflow-auto flex justify-center">
-              <div data-testid="pdf-stamp-stage" className="relative inline-block border-2 border-[#111111] shadow-[4px_4px_0_#111111]">
+              <div data-testid="pdf-stamp-stage" className="relative inline-block border-2 border-[#1c1238] shadow-[4px_4px_0_#1c1238]">
                 <PdfPageCanvas pdfBytes={previewBytes ?? pdf.bytes} pageNumber={pdf.pageIndex + 1} scale={1.15} testId="pdf-stamp-canvas" />
               </div>
             </div>
@@ -321,7 +321,7 @@ export function PdfStampTool({ variant, initialFile, onClearInitialFile }: Stamp
                         type="button"
                         aria-pressed={wmLayout === mode}
                         onClick={() => { setWmLayout(mode); setWmAngle(mode === 'diagonal' ? 45 : mode === 'tiled' ? 35 : 0); }}
-                        className={`py-1.5 text-xs font-bold capitalize border-2 border-[var(--ink)] rounded cursor-pointer ${wmLayout === mode ? 'bg-[var(--accent-yellow)] text-[#111111]' : 'bg-[var(--bg-subtle)]'}`}
+                        className={`py-1.5 text-xs font-bold capitalize border-2 border-[var(--ink)] rounded cursor-pointer ${wmLayout === mode ? 'bg-[var(--accent-yellow)] text-[#1c1238]' : 'bg-[var(--bg-subtle)]'}`}
                       >
                         {mode}
                       </button>
@@ -535,14 +535,14 @@ export function PdfStampTool({ variant, initialFile, onClearInitialFile }: Stamp
               type="button"
               disabled={busy}
               onClick={() => void handleDownload()}
-              className="w-full py-2.5 text-xs font-extrabold bg-[var(--accent-mint)] text-[#111111] jk-tactile-sm cursor-pointer disabled:opacity-50"
+              className="w-full py-2.5 text-xs font-extrabold bg-[var(--accent-mint)] text-[#1c1238] jk-tactile-sm cursor-pointer disabled:opacity-50"
               style={{ borderRadius: 'var(--radius-sm)' }}
             >
               {busy ? 'Applying Stamp…' : 'Download PDF'}
             </button>
 
             {exportMsg && (
-              <div data-testid="pdf-stamp-status" className="p-2.5 bg-[var(--accent-yellow)] text-[#111111] border-2 border-[#111111] rounded text-xs font-bold">
+              <div data-testid="pdf-stamp-status" className="p-2.5 bg-[var(--accent-yellow)] text-[#1c1238] border-2 border-[#1c1238] rounded text-xs font-bold">
                 {exportMsg}
               </div>
             )}

@@ -70,7 +70,7 @@ export function CopyButton({ text, label = 'Copy CSS' }: { text: string; label?:
     <button
       type="button"
       onClick={handleCopy}
-      className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[#111111] jk-tactile-sm cursor-pointer"
+      className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[#1c1238] jk-tactile-sm cursor-pointer"
       style={{ borderRadius: 'var(--radius-sm)' }}
     >
       {copied ? <Check className="w-3.5 h-3.5" aria-hidden="true" /> : <Copy className="w-3.5 h-3.5" aria-hidden="true" />}
@@ -95,7 +95,7 @@ export function ActionButton({
       className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold jk-tactile-sm cursor-pointer"
       style={{
         backgroundColor: accent,
-        color: accent === 'var(--surface)' ? 'var(--ink)' : '#111111',
+        color: accent === 'var(--surface)' ? 'var(--ink)' : '#1c1238',
         borderRadius: 'var(--radius-sm)'
       }}
     >

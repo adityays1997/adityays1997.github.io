@@ -36,7 +36,7 @@ const RADIUS_SM = { borderRadius: 'var(--radius-sm)' } as const;
 
 function ActionBtn({ onClick, disabled, tone = 'var(--accent-sky)', children }: { onClick: () => void; disabled?: boolean; tone?: string; children: ReactNode }) {
   return (
-    <button type="button" disabled={disabled} onClick={onClick} className="px-4 py-2 text-xs font-extrabold text-[#111111] jk-tactile-sm cursor-pointer disabled:opacity-50" style={{ ...RADIUS_SM, backgroundColor: tone }}>
+    <button type="button" disabled={disabled} onClick={onClick} className="px-4 py-2 text-xs font-extrabold text-[#1c1238] jk-tactile-sm cursor-pointer disabled:opacity-50" style={{ ...RADIUS_SM, backgroundColor: tone }}>
       {children}
     </button>
   );
@@ -128,7 +128,7 @@ export function AudioConverterTool({ initialFile, onClearInitialFile }: Props) {
             </label>
             <ActionBtn disabled={busy} onClick={() => void handleConvert()}>{busy ? 'Converting...' : 'Convert Audio'}</ActionBtn>
           </div>
-          {note && <div className="p-2.5 text-xs font-bold bg-[var(--accent-yellow)] text-[#111111]" style={{ border: 'var(--border-on-accent)', ...RADIUS_SM }}>{note}</div>}
+          {note && <div className="p-2.5 text-xs font-bold bg-[var(--accent-yellow)] text-[#1c1238]" style={{ border: 'var(--border-on-accent)', ...RADIUS_SM }}>{note}</div>}
         </div>
       )}
       {webmResult && (
@@ -223,7 +223,7 @@ export function AudioPitchTool({ initialFile, onClearInitialFile }: Props) {
             </div>
             <div className="flex flex-wrap gap-1.5">
               {[-12, -5, -2, 2, 5, 12].map((p) => (
-                <button key={p} type="button" onClick={() => setSemitones(p)} className={`px-2 py-1 text-xs font-mono-jk font-bold jk-tactile-sm cursor-pointer ${semitones === p ? 'bg-[var(--accent-yellow)] text-[#111111]' : 'bg-[var(--bg-subtle)]'}`} style={RADIUS_SM}>
+                <button key={p} type="button" onClick={() => setSemitones(p)} className={`px-2 py-1 text-xs font-mono-jk font-bold jk-tactile-sm cursor-pointer ${semitones === p ? 'bg-[var(--accent-yellow)] text-[#1c1238]' : 'bg-[var(--bg-subtle)]'}`} style={RADIUS_SM}>
                   {p > 0 ? `+${p}` : p}
                 </button>
               ))}
@@ -256,7 +256,7 @@ export function AudioSpeedTool({ initialFile, onClearInitialFile }: Props) {
             </div>
             <div className="flex flex-wrap gap-1.5">
               {[0.5, 0.75, 1.25, 1.5, 2.0].map((r) => (
-                <button key={r} type="button" onClick={() => setSpeed(r)} className={`px-2 py-1 text-xs font-mono-jk font-bold jk-tactile-sm cursor-pointer ${speed === r ? 'bg-[var(--accent-yellow)] text-[#111111]' : 'bg-[var(--bg-subtle)]'}`} style={RADIUS_SM}>
+                <button key={r} type="button" onClick={() => setSpeed(r)} className={`px-2 py-1 text-xs font-mono-jk font-bold jk-tactile-sm cursor-pointer ${speed === r ? 'bg-[var(--accent-yellow)] text-[#1c1238]' : 'bg-[var(--bg-subtle)]'}`} style={RADIUS_SM}>
                   {r}×
                 </button>
               ))}
@@ -583,7 +583,7 @@ export function VoiceRecorderTool({ initialFile, onClearInitialFile }: Props) {
           </div>
         </div>
         <canvas ref={canvasRef} width={720} height={76} className="w-full block" style={{ border: 'var(--border)', ...RADIUS_SM, height: '76px' }} />
-        {error && <div className="p-2.5 text-xs font-bold bg-[var(--accent-coral)] text-[#111111]" style={{ border: 'var(--border-on-accent)', ...RADIUS_SM }}>{error}</div>}
+        {error && <div className="p-2.5 text-xs font-bold bg-[var(--accent-coral)] text-[#1c1238]" style={{ border: 'var(--border-on-accent)', ...RADIUS_SM }}>{error}</div>}
         {metrics && <div className="text-xs font-mono-jk text-[var(--ink-muted)]">Peak {metrics.peakDb.toFixed(1)} dBFS · RMS {metrics.rmsDb.toFixed(1)} dBFS · {metrics.sampleRate} Hz</div>}
       </div>
       <AudioOutputPlayer buffer={recordedBuffer} filename="voice-recording.wav" title="Recorded Audio" />

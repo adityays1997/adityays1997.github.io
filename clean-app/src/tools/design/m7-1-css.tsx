@@ -94,10 +94,10 @@ function BorderRadiusPanel() {
         <div className="jk-surface p-6 grid place-items-center min-h-[260px]">
           <div
             data-testid="border-radius-preview"
-            className="w-48 h-48 grid place-items-center font-extrabold text-sm text-[#111111]"
+            className="w-48 h-48 grid place-items-center font-extrabold text-sm text-[#1c1238]"
             style={{
               background: 'linear-gradient(135deg, var(--accent-yellow), var(--accent-pink))',
-              border: '3px solid #111111',
+              border: '3px solid #1c1238',
               borderRadius: result.value
             }}
           >
@@ -114,7 +114,7 @@ function BorderRadiusPanel() {
 function BoxShadowPanel() {
   const { setStatusText } = useToolShell();
   const [layers, setLayers] = useState<ShadowLayer[]>([
-    { x: 0, y: 10, blur: 24, spread: -4, color: '#111111', opacity: 0.2, inset: false },
+    { x: 0, y: 10, blur: 24, spread: -4, color: '#1c1238', opacity: 0.2, inset: false },
     { x: 4, y: 4, blur: 0, spread: 0, color: '#5b7cfa', opacity: 0.9, inset: false }
   ]);
   const [boxHex, setBoxHex] = useState('#ffffff');
@@ -140,10 +140,10 @@ function BoxShadowPanel() {
               onClick={() =>
                 setLayers((prev) => [
                   ...prev,
-                  { x: 0, y: 8, blur: 16, spread: 0, color: '#111111', opacity: 0.15, inset: false }
+                  { x: 0, y: 8, blur: 16, spread: 0, color: '#1c1238', opacity: 0.15, inset: false }
                 ])
               }
-              className="px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-mint)] text-[#111111] jk-tactile-sm cursor-pointer"
+              className="px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-mint)] text-[#1c1238] jk-tactile-sm cursor-pointer"
               style={{ borderRadius: 'var(--radius-sm)' }}
             >
               + Add Layer
@@ -179,7 +179,7 @@ function BoxShadowPanel() {
 
         <div className="jk-surface p-8 grid place-items-center min-h-[260px] bg-[var(--bg-subtle)]">
           <div
-            className="w-52 h-36 grid place-items-center font-extrabold text-sm text-[#111111]"
+            className="w-52 h-36 grid place-items-center font-extrabold text-sm text-[#1c1238]"
             style={{ backgroundColor: boxHex, boxShadow: out.value, borderRadius: '10px', border: '1px solid rgba(0,0,0,0.08)' }}
           >
             Shadow Card
@@ -197,7 +197,7 @@ function TextShadowPanel() {
   const [text, setText] = useState('TOOLBOX');
   const [textColor, setTextColor] = useState('#111111');
   const [layers, setLayers] = useState<TextShadowLayer[]>([
-    { x: 3, y: 3, blur: 0, color: '#ffd84d', opacity: 1 },
+    { x: 3, y: 3, blur: 0, color: '#b79cff', opacity: 1 },
     { x: 6, y: 6, blur: 0, color: '#ff5c8a', opacity: 0.9 }
   ]);
 
@@ -277,13 +277,13 @@ function GlassmorphismPanel() {
         <div
           className="p-8 grid place-items-center min-h-[260px]"
           style={{
-            background: 'linear-gradient(135deg, #5b7cfa 0%, #ff5c8a 50%, #ffd84d 100%)',
+            background: 'linear-gradient(135deg, #5b7cfa 0%, #ff5c8a 50%, #b79cff 100%)',
             border: 'var(--border)',
             borderRadius: 'var(--radius-md)'
           }}
         >
           <div
-            className="w-64 p-5 text-[#111111]"
+            className="w-64 p-5 text-[#1c1238]"
             style={{
               background: `rgba(255, 255, 255, ${opacity})`,
               backdropFilter: `blur(${blur}px) saturate(${saturation}%)`,
@@ -342,7 +342,7 @@ function NeumorphismPanel() {
         </div>
 
         <div className="p-8 grid place-items-center min-h-[260px]" style={{ backgroundColor: bgHex, border: 'var(--border)', borderRadius: 'var(--radius-md)' }}>
-          <div className="w-44 h-44 grid place-items-center font-extrabold text-sm text-[#111111]" style={{ background: out.background, boxShadow: out.boxShadow, borderRadius: `${radius}px` }}>
+          <div className="w-44 h-44 grid place-items-center font-extrabold text-sm text-[#1c1238]" style={{ background: out.background, boxShadow: out.boxShadow, borderRadius: `${radius}px` }}>
             Soft UI
           </div>
         </div>
@@ -541,7 +541,7 @@ function BlobGeneratorPanel() {
             <button
               type="button"
               onClick={() => setSeed((s) => s + 17)}
-              className="px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[#111111] jk-tactile-sm cursor-pointer"
+              className="px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-yellow)] text-[#1c1238] jk-tactile-sm cursor-pointer"
               style={{ borderRadius: 'var(--radius-sm)' }}
             >
               Randomize Shape

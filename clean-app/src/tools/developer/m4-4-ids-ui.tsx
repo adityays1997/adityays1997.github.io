@@ -123,7 +123,7 @@ export function UuidGeneratorView() {
               <span className="jk-pill jk-pill-mint">Version: {inspected.version}</span>
               <span className="jk-pill jk-pill-yellow">Variant: {inspected.variant}</span>
               {inspected.timestampIso && (
-                <span className="jk-pill bg-[var(--accent-sky)] text-[#111111]">v7 Time: {inspected.timestampIso}</span>
+                <span className="jk-pill bg-[var(--accent-sky)] text-[#1c1238]">v7 Time: {inspected.timestampIso}</span>
               )}
             </div>
           ) : (

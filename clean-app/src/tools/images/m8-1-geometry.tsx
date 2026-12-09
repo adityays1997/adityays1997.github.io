@@ -400,7 +400,7 @@ export function ImageGeometryTool({
               onClick={() => setFlipH((v) => !v)}
               aria-pressed={flipH}
               className={`inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold jk-tactile-sm cursor-pointer ${
-                flipH ? 'bg-[var(--accent-yellow)] text-[#111111]' : 'bg-[var(--surface)]'
+                flipH ? 'bg-[var(--accent-yellow)] text-[#1c1238]' : 'bg-[var(--surface)]'
               }`}
               style={{ borderRadius: 'var(--radius-sm)' }}
             >
@@ -412,7 +412,7 @@ export function ImageGeometryTool({
               onClick={() => setFlipV((v) => !v)}
               aria-pressed={flipV}
               className={`inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold jk-tactile-sm cursor-pointer ${
-                flipV ? 'bg-[var(--accent-yellow)] text-[#111111]' : 'bg-[var(--surface)]'
+                flipV ? 'bg-[var(--accent-yellow)] text-[#1c1238]' : 'bg-[var(--surface)]'
               }`}
               style={{ borderRadius: 'var(--radius-sm)' }}
             >
@@ -482,7 +482,7 @@ export function ImageGeometryTool({
                 rendered.mime
               )
             }
-            className="ms-auto inline-flex items-center gap-1.5 px-3.5 py-1.5 text-xs font-extrabold bg-[var(--accent-mint)] text-[#111111] jk-tactile-sm cursor-pointer"
+            className="ms-auto inline-flex items-center gap-1.5 px-3.5 py-1.5 text-xs font-extrabold bg-[var(--accent-mint)] text-[#1c1238] jk-tactile-sm cursor-pointer"
             style={{ borderRadius: 'var(--radius-sm)' }}
           >
             <Download className="w-3.5 h-3.5" aria-hidden="true" />
@@ -492,7 +492,7 @@ export function ImageGeometryTool({
       </div>
 
       {error && (
-        <div className="p-3 bg-[var(--accent-coral)] text-[#111111] font-bold text-xs rounded border-2 border-[#111111]">
+        <div className="p-3 bg-[var(--accent-coral)] text-[#1c1238] font-bold text-xs rounded border-2 border-[#1c1238]">
           {error}
         </div>
       )}
@@ -517,7 +517,7 @@ export function ImageGeometryTool({
               className="max-h-80 max-w-full object-contain"
             />
           ) : (
-            <span className="text-xs font-semibold text-[#4a4740]">
+            <span className="text-xs font-semibold text-[#574d72]">
               Upload an image or click Load Sample Image to preview &amp; export
             </span>
           )}

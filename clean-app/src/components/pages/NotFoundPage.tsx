@@ -31,8 +31,8 @@ export function NotFoundPage({
           <button
             type="button"
             onClick={() => onNavigate('/')}
-            className="inline-flex items-center gap-2 px-4 py-2 text-sm font-extrabold bg-[var(--accent-yellow)] text-[#111111] jk-tactile-sm cursor-pointer"
-            style={{ border: '2px solid #111111', borderRadius: 'var(--radius-sm)' }}
+            className="inline-flex items-center gap-2 px-4 py-2 text-sm font-extrabold bg-[var(--accent-yellow)] text-[#1c1238] jk-tactile-sm cursor-pointer"
+            style={{ border: '2px solid #1c1238', borderRadius: 'var(--radius-sm)' }}
           >
             <Home className="w-4 h-4" aria-hidden="true" />
             <span>{t('pages.notFound.backHome')}</span>

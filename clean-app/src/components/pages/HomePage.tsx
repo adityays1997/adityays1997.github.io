@@ -39,7 +39,7 @@ export function HomePage({
           <div className="flex flex-wrap items-center gap-2.5">
             <span className="inline-flex items-center gap-2 font-mono-jk text-xs font-bold tracking-wider uppercase">
               <span
-                className="w-2.5 h-2.5 rounded-full bg-[var(--accent-mint)] border border-[#111111] inline-block"
+                className="w-2.5 h-2.5 rounded-full bg-[var(--accent-mint)] border border-[#1c1238] inline-block"
                 aria-hidden="true"
               />
               <span>{t('home.eyebrow')}</span>
@@ -95,11 +95,11 @@ export function HomePage({
 
             <div className="flex items-start justify-between gap-3">
               <div
-                className="w-14 h-14 bg-white text-[#111111] flex items-center justify-center"
+                className="w-14 h-14 bg-white text-[#1c1238] flex items-center justify-center"
                 style={{
-                  border: '2px solid #111111',
+                  border: '2px solid #1c1238',
                   borderRadius: 'var(--radius-md)',
-                  boxShadow: '3px 3px 0 #111111',
+                  boxShadow: '3px 3px 0 #1c1238',
                   transform: 'rotate(-3deg)'
                 }}
               >
@@ -107,9 +107,9 @@ export function HomePage({
               </div>
 
               <span
-                className="px-2.5 py-1 bg-white text-[#111111] font-mono-jk text-[11px] font-extrabold uppercase tracking-wider"
+                className="px-2.5 py-1 bg-white text-[#1c1238] font-mono-jk text-[11px] font-extrabold uppercase tracking-wider"
                 style={{
-                  border: '2px solid #111111',
+                  border: '2px solid #1c1238',
                   borderRadius: 'var(--radius-sm)'
                 }}
               >
@@ -129,9 +129,9 @@ export function HomePage({
                 <button
                   type="button"
                   onClick={() => fileInputRef.current?.click()}
-                  className="px-4 py-2 text-sm font-extrabold bg-[#111111] text-white jk-tactile-sm cursor-pointer"
+                  className="px-4 py-2 text-sm font-extrabold bg-[#1c1238] text-white jk-tactile-sm cursor-pointer"
                   style={{
-                    border: '2px solid #111111',
+                    border: '2px solid #1c1238',
                     borderRadius: 'var(--radius-sm)'
                   }}
                 >
@@ -141,9 +141,9 @@ export function HomePage({
                 <button
                   type="button"
                   onClick={onTriggerPaste}
-                  className="inline-flex items-center gap-1.5 px-3.5 py-2 text-sm font-extrabold bg-white text-[#111111] jk-tactile-sm cursor-pointer"
+                  className="inline-flex items-center gap-1.5 px-3.5 py-2 text-sm font-extrabold bg-white text-[#1c1238] jk-tactile-sm cursor-pointer"
                   style={{
-                    border: '2px solid #111111',
+                    border: '2px solid #1c1238',
                     borderRadius: 'var(--radius-sm)'
                   }}
                 >
@@ -156,7 +156,7 @@ export function HomePage({
 
               <span className="inline-flex items-center gap-1.5 font-mono-jk text-[11px] font-extrabold tracking-wider uppercase">
                 <span
-                  className="w-2 h-2 rounded-full bg-[var(--accent-mint)] border border-[#111111] inline-block"
+                  className="w-2 h-2 rounded-full bg-[var(--accent-mint)] border border-[#1c1238] inline-block"
                   aria-hidden="true"
                 />
                 <span>{t('home.nothingLeaves')}</span>
@@ -208,10 +208,10 @@ export function HomePage({
             className="block p-5 jk-tactile"
             style={{
               backgroundColor: 'var(--accent-yellow)',
-              color: '#111111',
-              border: '2px solid #111111',
+              color: '#1c1238',
+              border: '2px solid #1c1238',
               borderRadius: 'var(--radius-lg)',
-              boxShadow: '6px 6px 0 #111111'
+              boxShadow: '6px 6px 0 #1c1238'
             }}
           >
             <div className="flex items-start gap-4">
@@ -222,8 +222,8 @@ export function HomePage({
                 height={56}
                 className="w-14 h-14 shrink-0"
                 style={{
-                  backgroundColor: '#111111',
-                  border: '2px solid #111111',
+                  backgroundColor: '#1c1238',
+                  border: '2px solid #1c1238',
                   borderRadius: 'var(--radius-md)'
                 }}
               />
@@ -290,8 +290,8 @@ export function HomePage({
                         className="w-7 h-7 inline-flex items-center justify-center"
                         style={{
                           backgroundColor: cat.accentVar,
-                          color: '#111111',
-                          border: '1.5px solid #111111',
+                          color: '#1c1238',
+                          border: '1.5px solid #1c1238',
                           borderRadius: '6px'
                         }}
                       >
@@ -354,8 +354,8 @@ export function HomePage({
                       className="w-9 h-9 shrink-0 inline-flex items-center justify-center"
                       style={{
                         backgroundColor: cat.accentVar,
-                        color: '#111111',
-                        border: '2px solid #111111',
+                        color: '#1c1238',
+                        border: '2px solid #1c1238',
                         borderRadius: 'var(--radius-sm)'
                       }}
                     >

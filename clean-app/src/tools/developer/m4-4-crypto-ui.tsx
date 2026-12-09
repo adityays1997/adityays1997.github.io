@@ -311,7 +311,7 @@ export function JwtDecoderView() {
               </span>
             )}
             {decoded.signatureVerified === false && (
-              <span data-testid="jwt-sig-status" className="jk-pill bg-[var(--accent-coral)] text-[#111111]">
+              <span data-testid="jwt-sig-status" className="jk-pill bg-[var(--accent-coral)] text-[#1c1238]">
                 <ShieldX className="w-3.5 h-3.5" aria-hidden="true" />
                 <span>{decoded.verificationMessage}</span>
               </span>
@@ -324,7 +324,7 @@ export function JwtDecoderView() {
           </div>
 
           {decoded.warnings.length > 0 && (
-            <div className="p-3 bg-[var(--accent-orange)] text-[#111111] jk-surface text-xs font-bold space-y-1">
+            <div className="p-3 bg-[var(--accent-orange)] text-[#1c1238] jk-surface text-xs font-bold space-y-1">
               {decoded.warnings.map((w) => (
                 <div key={w}>Warning: {w}</div>
               ))}

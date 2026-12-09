@@ -38,17 +38,17 @@ export function CategoryPage({ category, onNavigate }: CategoryPageProps) {
         className="p-5 sm:p-6 jk-surface flex flex-col sm:flex-row sm:items-center justify-between gap-4"
         style={{
           backgroundColor: catMeta.accentVar,
-          color: '#111111',
-          border: '2px solid #111111'
+          color: '#1c1238',
+          border: '2px solid #1c1238'
         }}
       >
         <div className="flex items-start gap-3.5">
           <span
             className="w-12 h-12 shrink-0 inline-flex items-center justify-center bg-white"
             style={{
-              border: '2px solid #111111',
+              border: '2px solid #1c1238',
               borderRadius: 'var(--radius-sm)',
-              boxShadow: '2px 2px 0 #111111'
+              boxShadow: '2px 2px 0 #1c1238'
             }}
           >
             <CategoryIcon category={category} className="w-6 h-6" />
@@ -63,8 +63,8 @@ export function CategoryPage({ category, onNavigate }: CategoryPageProps) {
           </div>
         </div>
         <span
-          className="font-mono-jk text-xs font-extrabold px-3 py-1.5 bg-white text-[#111111] self-start sm:self-center shrink-0"
-          style={{ border: '2px solid #111111', borderRadius: 'var(--radius-sm)' }}
+          className="font-mono-jk text-xs font-extrabold px-3 py-1.5 bg-white text-[#1c1238] self-start sm:self-center shrink-0"
+          style={{ border: '2px solid #1c1238', borderRadius: 'var(--radius-sm)' }}
         >
           {t('pages.category.toolsCount', { count: allInCategory.length })}
         </span>

@@ -175,7 +175,7 @@ export default function BatchM42Ui({ tool, initialFile, onClearInitialFile }: To
         <button
           type="button"
           onClick={handleLoadSample}
-          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-lavender)] text-[#111111] jk-tactile-sm cursor-pointer"
+          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-lavender)] text-[#1c1238] jk-tactile-sm cursor-pointer"
           style={{ borderRadius: 'var(--radius-sm)' }}
         >
           <Play className="w-3.5 h-3.5" aria-hidden="true" />
@@ -355,7 +355,7 @@ export default function BatchM42Ui({ tool, initialFile, onClearInitialFile }: To
       )}
 
       {tool.slug === 'xml-validator' && result.xmlResult && (
-        <div role="status" className={`p-3 jk-surface flex items-center gap-2.5 text-sm font-bold ${result.xmlResult.valid ? 'bg-[var(--accent-mint)] text-[#111111]' : 'bg-[var(--accent-coral)] text-[#111111]'}`}>
+        <div role="status" className={`p-3 jk-surface flex items-center gap-2.5 text-sm font-bold ${result.xmlResult.valid ? 'bg-[var(--accent-mint)] text-[#1c1238]' : 'bg-[var(--accent-coral)] text-[#1c1238]'}`}>
           {result.xmlResult.valid ? (
             <>
               <CheckCircle2 className="w-5 h-5 shrink-0" aria-hidden="true" />
@@ -408,11 +408,11 @@ export default function BatchM42Ui({ tool, initialFile, onClearInitialFile }: To
               <button type="button" onClick={() => setRawOutputMode((v) => !v)} className="px-2 py-1 text-[11px] font-mono-jk font-bold bg-[var(--surface)] jk-tactile-sm cursor-pointer" style={{ borderRadius: 'var(--radius-sm)' }}>
                 {rawOutputMode ? 'Highlighted' : 'Raw'}
               </button>
-              <button type="button" onClick={() => void handleCopy()} disabled={!result.output} className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--accent-yellow)] text-[#111111] jk-tactile-sm cursor-pointer disabled:opacity-45" style={{ borderRadius: 'var(--radius-sm)' }}>
+              <button type="button" onClick={() => void handleCopy()} disabled={!result.output} className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--accent-yellow)] text-[#1c1238] jk-tactile-sm cursor-pointer disabled:opacity-45" style={{ borderRadius: 'var(--radius-sm)' }}>
                 {copied ? <Check className="w-3.5 h-3.5" aria-hidden="true" /> : <Copy className="w-3.5 h-3.5" aria-hidden="true" />}
                 <span>{copied ? 'Copied' : 'Copy'}</span>
               </button>
-              <button type="button" onClick={handleDownload} disabled={!result.output} className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--accent-mint)] text-[#111111] jk-tactile-sm cursor-pointer disabled:opacity-45" style={{ borderRadius: 'var(--radius-sm)' }}>
+              <button type="button" onClick={handleDownload} disabled={!result.output} className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--accent-mint)] text-[#1c1238] jk-tactile-sm cursor-pointer disabled:opacity-45" style={{ borderRadius: 'var(--radius-sm)' }}>
                 <Download className="w-3.5 h-3.5" aria-hidden="true" />
                 <span>Download</span>
               </button>
@@ -420,7 +420,7 @@ export default function BatchM42Ui({ tool, initialFile, onClearInitialFile }: To
           </div>
 
           {result.error ? (
-            <div className="p-4 m-3 bg-[var(--accent-coral)] text-[#111111] jk-surface-lg flex items-start gap-2.5">
+            <div className="p-4 m-3 bg-[var(--accent-coral)] text-[#1c1238] jk-surface-lg flex items-start gap-2.5">
               <AlertTriangle className="w-5 h-5 shrink-0 mt-0.5" aria-hidden="true" />
               <div className="space-y-1">
                 <div className="text-xs font-extrabold uppercase">Processing Error</div>

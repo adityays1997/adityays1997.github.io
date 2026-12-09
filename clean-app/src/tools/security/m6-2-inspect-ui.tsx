@@ -127,7 +127,7 @@ export function FileHashView({ initialFile, onClearInitialFile }: ToolComponentP
             <span
               data-testid="file-hash-verify-badge"
               className={`jk-pill ${
-                matchedAlg ? 'jk-pill-mint' : 'bg-[var(--accent-coral)] text-[#111111]'
+                matchedAlg ? 'jk-pill-mint' : 'bg-[var(--accent-coral)] text-[#1c1238]'
               }`}
             >
               {matchedAlg ? `Match (${matchedAlg})` : 'No Match'}
@@ -248,7 +248,7 @@ export function JwtInspectView() {
               </span>
             )}
             {result.signatureVerified === false && (
-              <span className="jk-pill bg-[var(--accent-coral)] text-[#111111]">
+              <span className="jk-pill bg-[var(--accent-coral)] text-[#1c1238]">
                 <ShieldX className="w-3.5 h-3.5" aria-hidden="true" />
                 <span>{result.verificationMessage}</span>
               </span>

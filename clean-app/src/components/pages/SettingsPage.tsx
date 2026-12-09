@@ -60,8 +60,8 @@ export function SettingsPage({
                 style={{
                   borderRadius: 'var(--radius-sm)',
                   backgroundColor: active ? 'var(--accent-yellow)' : 'var(--bg-subtle)',
-                  color: active ? '#111111' : 'var(--ink)',
-                  border: active ? '2px solid #111111' : 'var(--border)'
+                  color: active ? '#1c1238' : 'var(--ink)',
+                  border: active ? '2px solid #1c1238' : 'var(--border)'
                 }}
               >
                 <Icon className="w-4 h-4" aria-hidden="true" />
@@ -104,7 +104,7 @@ export function SettingsPage({
             type="checkbox"
             checked={sidebarCollapsed}
             onChange={(e) => setSidebarCollapsed(e.target.checked)}
-            className="w-5 h-5 accent-[#111111] cursor-pointer"
+            className="w-5 h-5 accent-[#1c1238] cursor-pointer"
           />
         </label>
 
@@ -124,8 +124,8 @@ export function SettingsPage({
             className="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-extrabold jk-tactile-sm cursor-pointer"
             style={{
               backgroundColor: 'var(--accent-coral)',
-              color: '#111111',
-              border: '2px solid #111111',
+              color: '#1c1238',
+              border: '2px solid #1c1238',
               borderRadius: 'var(--radius-sm)'
             }}
           >

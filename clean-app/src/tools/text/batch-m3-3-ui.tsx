@@ -42,11 +42,11 @@ function ActionBar({ onCopy, copied, onDownload, onSample, onClear, onUpload }: 
       {onSample && <button type="button" onClick={onSample} className="px-2.5 py-1 text-xs font-bold bg-[var(--surface)] jk-tactile-sm cursor-pointer rounded">Sample</button>}
       {onClear && <button type="button" onClick={onClear} className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--surface)] jk-tactile-sm cursor-pointer rounded"><Trash2 className="w-3.5 h-3.5" /> Clear</button>}
       {onCopy && (
-        <button type="button" onClick={onCopy} className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-extrabold bg-[var(--accent-yellow)] text-[#111111] jk-tactile-sm cursor-pointer rounded">
+        <button type="button" onClick={onCopy} className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-extrabold bg-[var(--accent-yellow)] text-[#1c1238] jk-tactile-sm cursor-pointer rounded">
           {copied ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}<span>{copied ? 'Copied' : 'Copy'}</span>
         </button>
       )}
-      {onDownload && <button type="button" onClick={onDownload} className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-extrabold bg-[var(--accent-mint)] text-[#111111] jk-tactile-sm cursor-pointer rounded"><Download className="w-3.5 h-3.5" /> Download</button>}
+      {onDownload && <button type="button" onClick={onDownload} className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-extrabold bg-[var(--accent-mint)] text-[#1c1238] jk-tactile-sm cursor-pointer rounded"><Download className="w-3.5 h-3.5" /> Download</button>}
     </div>
   );
 }
@@ -120,7 +120,7 @@ function DiffTool({ slug, initialFile, onClearInitialFile }: { slug: string; ini
             </div>
           )}
           <span className="jk-pill jk-pill-mint">+{diffRes.addedCount}</span>
-          <span className="jk-pill bg-[var(--accent-coral)] text-[#111111]">-{diffRes.removedCount}</span>
+          <span className="jk-pill bg-[var(--accent-coral)] text-[#1c1238]">-{diffRes.removedCount}</span>
         </div>
         <ActionBar copied={copied} onCopy={() => void copy(diffRes.patch)} onDownload={() => downloadTextOrBytes('changes.patch', diffRes.patch)} onClear={() => { setBefore(''); setAfter(''); }} />
       </div>
@@ -144,7 +144,7 @@ function DiffTool({ slug, initialFile, onClearInitialFile }: { slug: string; ini
       ) : (
         <div className="jk-surface p-4 font-mono-jk text-xs whitespace-pre-wrap leading-relaxed" data-testid="diff-output">
           {diffRes.parts.map((p, idx) => (
-            <span key={idx} className={p.added ? 'bg-emerald-200 dark:bg-emerald-900/70 text-[#111111] dark:text-emerald-100' : p.removed ? 'bg-rose-200 dark:bg-rose-900/70 text-[#111111] dark:text-rose-100 line-through' : ''}>
+            <span key={idx} className={p.added ? 'bg-emerald-200 dark:bg-emerald-900/70 text-[#1c1238] dark:text-emerald-100' : p.removed ? 'bg-rose-200 dark:bg-rose-900/70 text-[#1c1238] dark:text-rose-100 line-through' : ''}>
               {p.value}
             </span>
           ))}
@@ -422,7 +422,7 @@ function LineOpsTool({ slug, initialFile, onClearInitialFile }: { slug: string; 
         <ActionBar copied={copied} onCopy={() => void copy(computed.output)} onDownload={() => downloadTextOrBytes(`${slug}.txt`, computed.output)} onSample={() => setInput(M33_TOOL_SAMPLES[slug] ?? '')} onClear={() => setInput('')} onUpload={(f) => void f.text().then(setInput)} />
       </div>
 
-      {computed.error && <div role="alert" className="p-2.5 bg-[var(--accent-coral)] text-[#111111] border-2 border-[#111111] rounded text-xs font-extrabold">{computed.error}</div>}
+      {computed.error && <div role="alert" className="p-2.5 bg-[var(--accent-coral)] text-[#1c1238] border-2 border-[#1c1238] rounded text-xs font-extrabold">{computed.error}</div>}
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
         <div className="jk-surface p-3 space-y-1.5">

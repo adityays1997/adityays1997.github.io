@@ -58,7 +58,7 @@ function TreeNode({
   const renderPrimitive = (val: unknown) => {
     if (val === null) return <span className="text-[#9ca3af] italic">null</span>;
     if (typeof val === 'boolean') return <span className="text-[#c2410c] dark:text-[#ffa94d] font-bold">{String(val)}</span>;
-    if (typeof val === 'number') return <span className="text-[#b45309] dark:text-[#ffd84d] font-semibold">{String(val)}</span>;
+    if (typeof val === 'number') return <span className="text-[#b45309] dark:text-[#b79cff] font-semibold">{String(val)}</span>;
     return <span className="text-[#047857] dark:text-[#6ee7b7] break-all">{JSON.stringify(String(val))}</span>;
   };
 

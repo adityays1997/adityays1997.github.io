@@ -50,11 +50,11 @@ export function CopyDownloadBar({
 
   return (
     <div className="flex flex-wrap items-center gap-1.5">
-      <button type="button" onClick={() => void handleCopy()} disabled={!text} className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--accent-yellow)] text-[#111111] jk-tactile-sm cursor-pointer disabled:opacity-45" style={{ borderRadius: 'var(--radius-sm)' }}>
+      <button type="button" onClick={() => void handleCopy()} disabled={!text} className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--accent-yellow)] text-[#1c1238] jk-tactile-sm cursor-pointer disabled:opacity-45" style={{ borderRadius: 'var(--radius-sm)' }}>
         {copied ? <Check className="w-3.5 h-3.5" aria-hidden="true" /> : <Copy className="w-3.5 h-3.5" aria-hidden="true" />}
         <span>{copied ? 'Copied' : 'Copy'}</span>
       </button>
-      <button type="button" onClick={handleDownload} disabled={!text} className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--accent-mint)] text-[#111111] jk-tactile-sm cursor-pointer disabled:opacity-45" style={{ borderRadius: 'var(--radius-sm)' }}>
+      <button type="button" onClick={handleDownload} disabled={!text} className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--accent-mint)] text-[#1c1238] jk-tactile-sm cursor-pointer disabled:opacity-45" style={{ borderRadius: 'var(--radius-sm)' }}>
         <Download className="w-3.5 h-3.5" aria-hidden="true" />
         <span>Export</span>
       </button>
@@ -73,7 +73,7 @@ export function MetricCard({ label, value, mono = true }: { label: string; value
 
 export function ErrorCard({ message }: { message: string }) {
   return (
-    <div role="alert" className="p-3 bg-[var(--accent-coral)] text-[#111111] jk-surface flex items-start gap-2">
+    <div role="alert" className="p-3 bg-[var(--accent-coral)] text-[#1c1238] jk-surface flex items-start gap-2">
       <AlertTriangle className="w-4 h-4 shrink-0 mt-0.5" aria-hidden="true" />
       <span className="font-mono-jk text-xs font-bold">{message}</span>
     </div>
@@ -400,7 +400,7 @@ export function CurlConverterTool({ initialText }: { initialText?: string }) {
     <div className="max-w-7xl mx-auto space-y-4">
       <div className="p-3 jk-surface flex flex-wrap items-center justify-between gap-2">
         <div className="flex items-center gap-2">
-          <button type="button" onClick={() => setCurlInput(SAMPLE_CURL)} className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-lavender)] text-[#111111] jk-tactile-sm cursor-pointer" style={{ borderRadius: 'var(--radius-sm)' }}>
+          <button type="button" onClick={() => setCurlInput(SAMPLE_CURL)} className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-lavender)] text-[#1c1238] jk-tactile-sm cursor-pointer" style={{ borderRadius: 'var(--radius-sm)' }}>
             <Play className="w-3.5 h-3.5" aria-hidden="true" /><span>Load Sample</span>
           </button>
           <button type="button" onClick={() => setCurlInput('')} className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold bg-[var(--surface)] jk-tactile-sm cursor-pointer" style={{ borderRadius: 'var(--radius-sm)' }}>
@@ -510,7 +510,7 @@ export function RequestGeneratorOrClientTool({ mode }: { mode: 'curl' | 'fetch' 
   return (
     <div className="max-w-7xl mx-auto space-y-4">
       {mode === 'client' && (
-        <div role="note" data-testid="http-client-cors-notice" className="p-3 bg-[var(--accent-yellow)] text-[#111111] jk-surface flex items-start gap-2.5 text-xs font-bold">
+        <div role="note" data-testid="http-client-cors-notice" className="p-3 bg-[var(--accent-yellow)] text-[#1c1238] jk-surface flex items-start gap-2.5 text-xs font-bold">
           <ShieldAlert className="w-4 h-4 shrink-0 mt-0.5" aria-hidden="true" />
           <span>Offline &amp; CORS Notice: No network calls run on page load. Clicking <strong>Send</strong> calls browser <code>fetch()</code> directly—target APIs must allow CORS and require connectivity.</span>
         </div>
@@ -523,7 +523,7 @@ export function RequestGeneratorOrClientTool({ mode }: { mode: 'curl' | 'fetch' 
           </select>
           <input aria-label="Request URL" type="url" value={req.url} onChange={(e) => setReq((p) => ({ ...p, url: e.target.value }))} className="jk-input flex-1 min-w-[240px] font-mono-jk text-xs" placeholder="https://api.example.com/v1/resource" />
           {mode === 'client' && (
-            <button type="button" onClick={() => void handleSend()} disabled={sending || !req.url.trim()} className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-extrabold bg-[var(--accent-mint)] text-[#111111] jk-tactile-sm cursor-pointer disabled:opacity-50" style={{ borderRadius: 'var(--radius-sm)' }}>
+            <button type="button" onClick={() => void handleSend()} disabled={sending || !req.url.trim()} className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-extrabold bg-[var(--accent-mint)] text-[#1c1238] jk-tactile-sm cursor-pointer disabled:opacity-50" style={{ borderRadius: 'var(--radius-sm)' }}>
               <Send className="w-3.5 h-3.5" aria-hidden="true" /><span>{sending ? 'Sending...' : 'Send'}</span>
             </button>
           )}

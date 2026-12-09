@@ -155,7 +155,7 @@ export function StatsDataTools({ tool, initialFile, onClearInitialFile }: ToolCo
           <button
             type="button"
             onClick={() => setInput(SAMPLE_NUMBERS)}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-lavender)] text-[#111111] jk-tactile-sm cursor-pointer"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-lavender)] text-[#1c1238] jk-tactile-sm cursor-pointer"
             style={{ borderRadius: 'var(--radius-sm)' }}
           >
             <Play className="w-3.5 h-3.5" aria-hidden="true" />
@@ -211,7 +211,7 @@ export function StatsDataTools({ tool, initialFile, onClearInitialFile }: ToolCo
               type="button"
               onClick={() => void handleCopy()}
               disabled={!reportJson}
-              className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--accent-yellow)] text-[#111111] jk-tactile-sm cursor-pointer disabled:opacity-45"
+              className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--accent-yellow)] text-[#1c1238] jk-tactile-sm cursor-pointer disabled:opacity-45"
               style={{ borderRadius: 'var(--radius-sm)' }}
             >
               {copied ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
@@ -221,7 +221,7 @@ export function StatsDataTools({ tool, initialFile, onClearInitialFile }: ToolCo
               type="button"
               onClick={handleDownload}
               disabled={!reportJson}
-              className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--accent-mint)] text-[#111111] jk-tactile-sm cursor-pointer disabled:opacity-45"
+              className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--accent-mint)] text-[#1c1238] jk-tactile-sm cursor-pointer disabled:opacity-45"
               style={{ borderRadius: 'var(--radius-sm)' }}
             >
               <Download className="w-3.5 h-3.5" />
@@ -278,7 +278,7 @@ export function StatsDataTools({ tool, initialFile, onClearInitialFile }: ToolCo
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
                 <div className="jk-surface p-4 space-y-2">
                   <h3 className="text-xs font-extrabold uppercase font-mono-jk">Distribution Histogram</h3>
-                  <svg viewBox="0 0 460 200" className="w-full h-auto bg-[#ffffff] border-2 border-[#111111] rounded" role="img" aria-label="Histogram">
+                  <svg viewBox="0 0 460 200" className="w-full h-auto bg-[#ffffff] border-2 border-[#1c1238] rounded" role="img" aria-label="Histogram">
                     {stats.histogram.map((bin, i) => {
                       const barW = 410 / stats.histogram.length;
                       const h = (bin.count / maxBinCount) * 140;
@@ -315,7 +315,7 @@ export function StatsDataTools({ tool, initialFile, onClearInitialFile }: ToolCo
           {tool.slug === 'standard-deviation' && stdDetails && (
             <>
               <div className="grid grid-cols-2 sm:grid-cols-5 gap-3 font-mono-jk">
-                <div className="p-3 jk-surface bg-[var(--accent-lime)] text-[#111111]">
+                <div className="p-3 jk-surface bg-[var(--accent-lime)] text-[#1c1238]">
                   <div className="text-[10px] font-bold uppercase">{stdMode === 'sample' ? 'Sample SD (s)' : 'Population SD (σ)'}</div>
                   <div className="text-xl font-extrabold">{fmtNum(stdDetails.stdDev)}</div>
                 </div>
@@ -410,7 +410,7 @@ export function StatsDataTools({ tool, initialFile, onClearInitialFile }: ToolCo
                 </div>
 
                 <div className="grid grid-cols-2 gap-3 font-mono-jk">
-                  <div className="p-3 bg-[var(--accent-lime)] text-[#111111] border-2 border-[#111111] rounded">
+                  <div className="p-3 bg-[var(--accent-lime)] text-[#1c1238] border-2 border-[#1c1238] rounded">
                     <div className="text-[10px] font-bold uppercase">P{targetPercentile} Value</div>
                     <div className="text-2xl font-extrabold">{fmtNum(customPercentileVal)}</div>
                   </div>

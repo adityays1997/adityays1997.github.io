@@ -19,7 +19,7 @@ function ZipToolkitView({ initialFile, onClearInitialFile }: { initialFile?: Fil
           type="button"
           onClick={() => setTab('edit')}
           className={`px-3 py-1.5 text-xs font-extrabold jk-tactile-sm cursor-pointer ${
-            tab === 'edit' ? 'bg-[var(--accent-yellow)] text-[#111111]' : 'bg-[var(--surface)]'
+            tab === 'edit' ? 'bg-[var(--accent-yellow)] text-[#1c1238]' : 'bg-[var(--surface)]'
           }`}
           style={{ borderRadius: 'var(--radius-sm)' }}
         >
@@ -29,7 +29,7 @@ function ZipToolkitView({ initialFile, onClearInitialFile }: { initialFile?: Fil
           type="button"
           onClick={() => setTab('browse')}
           className={`px-3 py-1.5 text-xs font-extrabold jk-tactile-sm cursor-pointer ${
-            tab === 'browse' ? 'bg-[var(--accent-yellow)] text-[#111111]' : 'bg-[var(--surface)]'
+            tab === 'browse' ? 'bg-[var(--accent-yellow)] text-[#1c1238]' : 'bg-[var(--surface)]'
           }`}
           style={{ borderRadius: 'var(--radius-sm)' }}
         >

@@ -53,7 +53,7 @@ function ActionButton({ onClick, disabled, children, accent }: {
       onClick={onClick}
       disabled={disabled}
       className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold uppercase jk-tactile-sm cursor-pointer disabled:opacity-45 disabled:cursor-not-allowed"
-      style={{ borderRadius: 'var(--radius-sm)', backgroundColor: accent ?? 'var(--surface)', color: accent ? '#111111' : 'var(--ink)' }}
+      style={{ borderRadius: 'var(--radius-sm)', backgroundColor: accent ?? 'var(--surface)', color: accent ? '#1c1238' : 'var(--ink)' }}
     >
       {children}
     </button>
@@ -69,12 +69,12 @@ function StatsGrid({ cards, cols = 2 }: { cards: CounterCardSpec[]; cols?: 2 | 3
           className="p-3 bg-[var(--surface)]"
           style={{ border: 'var(--border)', borderRadius: 'var(--radius-sm)', boxShadow: 'var(--shadow-sm)', backgroundColor: c.accent }}
         >
-          <div className={`font-mono-jk text-[11px] font-bold uppercase tracking-wide ${c.accent ? 'text-[#111111]/80' : 'text-[var(--ink-muted)]'}`}>
+          <div className={`font-mono-jk text-[11px] font-bold uppercase tracking-wide ${c.accent ? 'text-[#1c1238]/80' : 'text-[var(--ink-muted)]'}`}>
             {c.label}
           </div>
-          <div className={`text-xl sm:text-2xl font-black tabular-nums mt-0.5 ${c.accent ? 'text-[#111111]' : ''}`}>{c.value}</div>
+          <div className={`text-xl sm:text-2xl font-black tabular-nums mt-0.5 ${c.accent ? 'text-[#1c1238]' : ''}`}>{c.value}</div>
           {c.sub && (
-            <div className={`font-mono-jk text-[11px] mt-0.5 truncate ${c.accent ? 'text-[#111111]/75' : 'text-[var(--ink-muted)]'}`}>
+            <div className={`font-mono-jk text-[11px] mt-0.5 truncate ${c.accent ? 'text-[#1c1238]/75' : 'text-[var(--ink-muted)]'}`}>
               {c.sub}
             </div>
           )}
@@ -153,12 +153,12 @@ function NumberInput({ label, value, min, max, onChange, width = 'w-14' }: {
 function tokenBadgeClass(token: WhitespaceToken): string {
   switch (token.kind) {
     case 'space': return 'text-[var(--accent-blue)] font-bold';
-    case 'tab': return 'bg-[var(--accent-yellow)] text-[#111111] px-0.5 rounded-[3px] font-bold';
+    case 'tab': return 'bg-[var(--accent-yellow)] text-[#1c1238] px-0.5 rounded-[3px] font-bold';
     case 'lf':
     case 'crlf':
     case 'cr': return 'text-[var(--accent-coral)] font-bold';
-    case 'nbsp': return 'bg-[var(--accent-lavender)] text-[#111111] px-0.5 rounded-[3px] font-bold';
-    case 'zw': return 'bg-[var(--accent-pink)] text-[#111111] px-0.5 rounded-[3px] font-bold';
+    case 'nbsp': return 'bg-[var(--accent-lavender)] text-[#1c1238] px-0.5 rounded-[3px] font-bold';
+    case 'zw': return 'bg-[var(--accent-pink)] text-[#1c1238] px-0.5 rounded-[3px] font-bold';
     default: return '';
   }
 }

@@ -175,7 +175,7 @@ export function ImageConvertTool({
           type="button"
           disabled={!image || busy || loading}
           onClick={() => void runConvert()}
-          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-sky)] text-[#111111] jk-tactile-sm cursor-pointer disabled:opacity-45"
+          className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-sky)] text-[#1c1238] jk-tactile-sm cursor-pointer disabled:opacity-45"
           style={{ borderRadius: 'var(--radius-sm)' }}
         >
           <RefreshCw className="w-3.5 h-3.5" aria-hidden="true" />
@@ -186,7 +186,7 @@ export function ImageConvertTool({
           <button
             type="button"
             onClick={() => triggerDownloadBytes(result.bytes, result.filename, result.mime)}
-            className="ms-auto inline-flex items-center gap-1.5 px-3.5 py-1.5 text-xs font-extrabold bg-[var(--accent-mint)] text-[#111111] jk-tactile-sm cursor-pointer"
+            className="ms-auto inline-flex items-center gap-1.5 px-3.5 py-1.5 text-xs font-extrabold bg-[var(--accent-mint)] text-[#1c1238] jk-tactile-sm cursor-pointer"
             style={{ borderRadius: 'var(--radius-sm)' }}
           >
             <Download className="w-3.5 h-3.5" aria-hidden="true" />
@@ -196,7 +196,7 @@ export function ImageConvertTool({
       </div>
 
       {error && (
-        <div className="p-3 bg-[var(--accent-coral)] text-[#111111] font-bold text-xs rounded border-2 border-[#111111]">
+        <div className="p-3 bg-[var(--accent-coral)] text-[#1c1238] font-bold text-xs rounded border-2 border-[#1c1238]">
           {error}
         </div>
       )}
@@ -218,7 +218,7 @@ export function ImageConvertTool({
                 className="max-h-64 max-w-full object-contain"
               />
             ) : (
-              <span className="text-xs font-semibold text-[#4a4740]">
+              <span className="text-xs font-semibold text-[#574d72]">
                 Choose an image or click Load Sample Image
               </span>
             )}
@@ -245,7 +245,7 @@ export function ImageConvertTool({
                 className="max-h-64 max-w-full object-contain"
               />
             ) : (
-              <span className="text-xs font-semibold text-[#4a4740]">Output preview appears here</span>
+              <span className="text-xs font-semibold text-[#574d72]">Output preview appears here</span>
             )}
           </div>
         </div>
@@ -300,7 +300,7 @@ export function ImageToBase64Tool({
       />
 
       {error && (
-        <div className="p-3 bg-[var(--accent-coral)] text-[#111111] font-bold text-xs rounded border-2 border-[#111111]">
+        <div className="p-3 bg-[var(--accent-coral)] text-[#1c1238] font-bold text-xs rounded border-2 border-[#1c1238]">
           {error}
         </div>
       )}
@@ -337,7 +337,7 @@ export function ImageToBase64Tool({
                   <button
                     type="button"
                     onClick={() => void copyValue(item.key, item.value)}
-                    className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--accent-yellow)] text-[#111111] jk-tactile-sm cursor-pointer"
+                    className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--accent-yellow)] text-[#1c1238] jk-tactile-sm cursor-pointer"
                     style={{ borderRadius: 'var(--radius-sm)' }}
                   >
                     {copiedKey === item.key ? (
@@ -458,7 +458,7 @@ export function ImageToIcoTool({
                 'image/x-icon'
               )
             }
-            className="ms-auto inline-flex items-center gap-1.5 px-3.5 py-1.5 text-xs font-extrabold bg-[var(--accent-mint)] text-[#111111] jk-tactile-sm cursor-pointer"
+            className="ms-auto inline-flex items-center gap-1.5 px-3.5 py-1.5 text-xs font-extrabold bg-[var(--accent-mint)] text-[#1c1238] jk-tactile-sm cursor-pointer"
             style={{ borderRadius: 'var(--radius-sm)' }}
           >
             <Download className="w-3.5 h-3.5" aria-hidden="true" />
@@ -468,7 +468,7 @@ export function ImageToIcoTool({
       </div>
 
       {error && (
-        <div className="p-3 bg-[var(--accent-coral)] text-[#111111] font-bold text-xs rounded border-2 border-[#111111]">
+        <div className="p-3 bg-[var(--accent-coral)] text-[#1c1238] font-bold text-xs rounded border-2 border-[#1c1238]">
           {error}
         </div>
       )}

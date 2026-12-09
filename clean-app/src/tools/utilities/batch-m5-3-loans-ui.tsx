@@ -232,7 +232,7 @@ export function BatchM53LoansPanel({
                       type="button"
                       onClick={() => setDownPaymentMode(dm)}
                       className={`px-1.5 py-0.5 text-[10px] font-mono-jk font-extrabold border border-[var(--ink)] rounded cursor-pointer ${
-                        downPaymentMode === dm ? 'bg-[var(--accent-yellow)] text-[#111111]' : 'bg-[var(--bg-subtle)]'
+                        downPaymentMode === dm ? 'bg-[var(--accent-yellow)] text-[#1c1238]' : 'bg-[var(--bg-subtle)]'
                       }`}
                     >
                       {dm === 'amount' ? currencySymbol : '%'}

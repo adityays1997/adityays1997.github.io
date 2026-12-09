@@ -290,7 +290,7 @@ export function WorkbenchM61({ tool, initialFile, onClearInitialFile }: ToolComp
                     className={`px-2.5 py-1 text-xs font-extrabold uppercase cursor-pointer transition-colors ${
                       active
                         ? 'bg-[var(--ink)] text-[var(--surface)]'
-                        : 'bg-[var(--surface)] text-[var(--ink)] hover:bg-[var(--accent-yellow)] hover:text-[#111111]'
+                        : 'bg-[var(--surface)] text-[var(--ink)] hover:bg-[var(--accent-yellow)] hover:text-[#1c1238]'
                     }`}
                     style={{ border: 'var(--border)', borderRadius: 'var(--radius-sm)' }}
                   >
@@ -305,7 +305,7 @@ export function WorkbenchM61({ tool, initialFile, onClearInitialFile }: ToolComp
                 <FileUp className="w-3.5 h-3.5" aria-hidden="true" />
                 <span>Open</span>
               </button>
-              <button type="button" onClick={() => setInput(isCsvStudio ? SAMPLE_CSV : SAMPLE_JSON)} className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--accent-lavender)] text-[#111111] jk-tactile-sm cursor-pointer" style={{ borderRadius: 'var(--radius-sm)' }}>
+              <button type="button" onClick={() => setInput(isCsvStudio ? SAMPLE_CSV : SAMPLE_JSON)} className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--accent-lavender)] text-[#1c1238] jk-tactile-sm cursor-pointer" style={{ borderRadius: 'var(--radius-sm)' }}>
                 <Play className="w-3.5 h-3.5" aria-hidden="true" />
                 <span>Sample</span>
               </button>
@@ -371,7 +371,7 @@ export function WorkbenchM61({ tool, initialFile, onClearInitialFile }: ToolComp
                     <JsonTreeView data={jsonCheck.value} searchQuery={treeSearch} />
                   </div>
                 ) : (
-                  <div className="p-4 m-4 bg-[var(--accent-coral)] text-[#111111] jk-surface text-xs font-bold">
+                  <div className="p-4 m-4 bg-[var(--accent-coral)] text-[#1c1238] jk-surface text-xs font-bold">
                     Fix JSON syntax error to inspect tree: {jsonCheck?.error?.message}
                   </div>
                 )}
@@ -452,7 +452,7 @@ export function WorkbenchM61({ tool, initialFile, onClearInitialFile }: ToolComp
                     {csvProfile.columns.map((col) => (
                       <tr key={col.index}>
                         <td className="p-2 border border-[var(--ink)]/30 font-bold">{col.name}</td>
-                        <td className="p-2 border border-[var(--ink)]/30"><span className="px-1.5 py-0.5 bg-[var(--accent-sky)] text-[#111111] font-bold rounded">{col.inferredType}</span></td>
+                        <td className="p-2 border border-[var(--ink)]/30"><span className="px-1.5 py-0.5 bg-[var(--accent-sky)] text-[#1c1238] font-bold rounded">{col.inferredType}</span></td>
                         <td className="p-2 border border-[var(--ink)]/30 text-end">{col.nonNullCount} ({(100 - col.nullPct).toFixed(0)}%)</td>
                         <td className="p-2 border border-[var(--ink)]/30 text-end">{col.uniqueCount}</td>
                         <td className="p-2 border border-[var(--ink)]/30">

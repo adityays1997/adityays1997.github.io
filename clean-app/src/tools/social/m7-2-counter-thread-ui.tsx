@@ -115,9 +115,9 @@ export function SocialCharacterCounterWorkspace({
                     <div className="text-[11px] text-[var(--ink-muted)]">{p.surface}</div>
                   </div>
                   <span
-                    className={`font-mono-jk text-[11px] font-extrabold px-2 py-0.5 rounded border border-[#111111] ${
+                    className={`font-mono-jk text-[11px] font-extrabold px-2 py-0.5 rounded border border-[#1c1238] ${
                       p.overLimit
-                        ? 'bg-[var(--accent-coral)] text-[#111111]'
+                        ? 'bg-[var(--accent-coral)] text-[#1c1238]'
                         : 'bg-[var(--bg-subtle)]'
                     }`}
                   >
@@ -267,7 +267,7 @@ export function ThreadSplitterWorkspace({
                 }
               });
             }}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-mint)] text-[#111111] jk-tactile-sm cursor-pointer"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold bg-[var(--accent-mint)] text-[#1c1238] jk-tactile-sm cursor-pointer"
             style={{ borderRadius: 'var(--radius-sm)' }}
           >
             {copiedAll ? <Check className="w-3.5 h-3.5" aria-hidden="true" /> : <Copy className="w-3.5 h-3.5" aria-hidden="true" />}

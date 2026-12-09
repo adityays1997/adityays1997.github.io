@@ -98,7 +98,7 @@ export function CopyButton({
       type="button"
       onClick={() => void handleCopy()}
       disabled={!text}
-      className={`inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--accent-yellow)] text-[#111111] jk-tactile-sm cursor-pointer disabled:opacity-45 ${className}`}
+      className={`inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--accent-yellow)] text-[#1c1238] jk-tactile-sm cursor-pointer disabled:opacity-45 ${className}`}
       style={SM_RADIUS}
     >
       {copied ? (
@@ -127,7 +127,7 @@ export function DownloadTextBtn({
       type="button"
       onClick={() => content && downloadTextFile(filename, content, mime)}
       disabled={!content}
-      className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--accent-mint)] text-[#111111] jk-tactile-sm cursor-pointer disabled:opacity-45"
+      className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold bg-[var(--accent-mint)] text-[#1c1238] jk-tactile-sm cursor-pointer disabled:opacity-45"
       style={SM_RADIUS}
     >
       <Download className="w-3.5 h-3.5" aria-hidden="true" />
@@ -153,7 +153,7 @@ export function ActionBtn({
       onClick={onClick}
       disabled={disabled}
       className={`inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold ${bg} ${
-        bg !== 'bg-[var(--surface)]' ? 'text-[#111111]' : ''
+        bg !== 'bg-[var(--surface)]' ? 'text-[#1c1238]' : ''
       } jk-tactile-sm cursor-pointer disabled:opacity-45`}
       style={SM_RADIUS}
     >
@@ -166,7 +166,7 @@ export function ErrorBanner({ title = 'Error', message }: { title?: string; mess
   return (
     <div
       role="alert"
-      className="p-3.5 bg-[var(--accent-coral)] text-[#111111] jk-surface flex items-start gap-2.5"
+      className="p-3.5 bg-[var(--accent-coral)] text-[#1c1238] jk-surface flex items-start gap-2.5"
     >
       <AlertTriangle className="w-5 h-5 shrink-0 mt-0.5" aria-hidden="true" />
       <div className="space-y-0.5 min-w-0">
@@ -189,7 +189,7 @@ export function NoticeBanner({
   return (
     <div
       role="status"
-      className={`p-3.5 ${bg} text-[#111111] jk-surface flex items-start gap-2.5`}
+      className={`p-3.5 ${bg} text-[#1c1238] jk-surface flex items-start gap-2.5`}
     >
       <Info className="w-5 h-5 shrink-0 mt-0.5" aria-hidden="true" />
       <div className="space-y-0.5 min-w-0">
@@ -253,7 +253,7 @@ export function EntropyMeter({ report }: { report: EntropyReport }) {
       data-testid="entropy-meter"
       className="flex flex-wrap items-center gap-2 font-mono-jk text-xs"
     >
-      <span className={`jk-pill ${badgeColor} text-[#111111]`}>
+      <span className={`jk-pill ${badgeColor} text-[#1c1238]`}>
         {report.bits} bits · {report.strength}
       </span>
       <span className="text-[var(--ink-muted)]">Brute-force: {report.crackEstimate}</span>

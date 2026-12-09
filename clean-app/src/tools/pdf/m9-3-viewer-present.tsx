@@ -102,7 +102,7 @@ export function PdfViewerTool({
         canvas.style.width = `${Math.floor(viewport.width)}px`;
         canvas.style.height = `${Math.floor(viewport.height)}px`;
         canvas.className =
-          'bg-white border-2 border-[#111111] shadow-[4px_4px_0_#111111] block max-w-full h-auto';
+          'bg-white border-2 border-[#1c1238] shadow-[4px_4px_0_#1c1238] block max-w-full h-auto';
         canvas.setAttribute('data-testid', `pdf-viewer-page-${pageNum}`);
         wrapper.appendChild(canvas);
         container.appendChild(wrapper);
@@ -164,7 +164,7 @@ export function PdfViewerTool({
       />
 
       {docError && (
-        <div className="p-3 bg-[var(--accent-coral)] text-[#111111] jk-surface text-xs font-bold">
+        <div className="p-3 bg-[var(--accent-coral)] text-[#1c1238] jk-surface text-xs font-bold">
           {docError}
         </div>
       )}
@@ -199,7 +199,7 @@ export function PdfViewerTool({
                     max={Math.max(1, numPages)}
                     value={currentPage}
                     onChange={(e) => jumpToPage(Number(e.target.value) || 1)}
-                    className="w-12 px-1.5 py-0.5 text-center border border-[#111111] bg-[var(--surface)]"
+                    className="w-12 px-1.5 py-0.5 text-center border border-[#1c1238] bg-[var(--surface)]"
                   />{' '}
                   / {numPages}
                 </span>
@@ -448,14 +448,14 @@ export function PdfPresentationTool({
           title="Present any PDF deck fullscreen with keyboard navigation (Left/Right/F) and speaker timer"
         />
       ) : (
-        <div ref={stageRef} className="p-4 bg-[#141413] text-[#f4f0e8] jk-surface space-y-4">
+        <div ref={stageRef} className="p-4 bg-[#141413] text-[#f4f0fb] jk-surface space-y-4">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <div className="flex items-center gap-2">
               <button
                 type="button"
                 onClick={() => setSlideIndex((s) => Math.max(1, s - 1))}
                 disabled={slideIndex <= 1}
-                className="px-3 py-1.5 text-xs font-extrabold bg-[#ffd84d] text-[#111111] jk-tactile-sm cursor-pointer disabled:opacity-40"
+                className="px-3 py-1.5 text-xs font-extrabold bg-[#b79cff] text-[#1c1238] jk-tactile-sm cursor-pointer disabled:opacity-40"
                 style={{ borderRadius: 'var(--radius-sm)' }}
               >
                 Prev
@@ -467,7 +467,7 @@ export function PdfPresentationTool({
                 type="button"
                 onClick={() => setSlideIndex((s) => Math.min(numPages, s + 1))}
                 disabled={slideIndex >= numPages}
-                className="px-3 py-1.5 text-xs font-extrabold bg-[#ffd84d] text-[#111111] jk-tactile-sm cursor-pointer disabled:opacity-40"
+                className="px-3 py-1.5 text-xs font-extrabold bg-[#b79cff] text-[#1c1238] jk-tactile-sm cursor-pointer disabled:opacity-40"
                 style={{ borderRadius: 'var(--radius-sm)' }}
               >
                 Next
@@ -475,13 +475,13 @@ export function PdfPresentationTool({
             </div>
 
             <div className="flex flex-wrap items-center gap-2">
-              <span data-testid="speaker-timer" className="font-mono-jk text-xs font-bold px-2.5 py-1 bg-[#222220] border border-[#f4f0e8]">
+              <span data-testid="speaker-timer" className="font-mono-jk text-xs font-bold px-2.5 py-1 bg-[#222220] border border-[#f4f0fb]">
                 {mm}:{ss}
               </span>
               <button
                 type="button"
                 onClick={() => setTimerRunning((r) => !r)}
-                className="inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-bold bg-[#6ee7b7] text-[#111111] jk-tactile-sm cursor-pointer"
+                className="inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-bold bg-[#6ee7b7] text-[#1c1238] jk-tactile-sm cursor-pointer"
                 style={{ borderRadius: 'var(--radius-sm)' }}
               >
                 {timerRunning ? <Pause className="w-3.5 h-3.5" /> : <Play className="w-3.5 h-3.5" />}
@@ -494,7 +494,7 @@ export function PdfPresentationTool({
                   setElapsedSec(0);
                 }}
                 aria-label="Reset timer"
-                className="p-1.5 bg-[#2a2a27] text-[#f4f0e8] border border-[#f4f0e8] cursor-pointer"
+                className="p-1.5 bg-[#2a2a27] text-[#f4f0fb] border border-[#f4f0fb] cursor-pointer"
                 style={{ borderRadius: 'var(--radius-sm)' }}
               >
                 <RotateCcw className="w-3.5 h-3.5" />
@@ -502,7 +502,7 @@ export function PdfPresentationTool({
               <button
                 type="button"
                 onClick={() => void toggleFullscreen()}
-                className="inline-flex items-center gap-1 px-3 py-1.5 text-xs font-extrabold bg-[#7fd8ff] text-[#111111] jk-tactile-sm cursor-pointer"
+                className="inline-flex items-center gap-1 px-3 py-1.5 text-xs font-extrabold bg-[#7fd8ff] text-[#1c1238] jk-tactile-sm cursor-pointer"
                 style={{ borderRadius: 'var(--radius-sm)' }}
               >
                 {isFullscreen ? <Minimize2 className="w-3.5 h-3.5" /> : <Maximize2 className="w-3.5 h-3.5" />}
@@ -515,7 +515,7 @@ export function PdfPresentationTool({
             <canvas
               ref={canvasRef}
               data-testid="presentation-canvas"
-              className="max-w-full max-h-[65vh] bg-white border-2 border-[#f4f0e8] shadow-[6px_6px_0_#000000]"
+              className="max-w-full max-h-[65vh] bg-white border-2 border-[#f4f0fb] shadow-[6px_6px_0_#000000]"
             />
           </div>
         </div>
