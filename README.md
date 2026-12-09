@@ -1,6 +1,8 @@
 # Personal ToolBox
 
-By **Aditya YS**
+Customised by **Aditya YS**
+
+Personal ToolBox is my customised version of the open-source [ToolBox](https://github.com/jellykitsite/jellykitsite.github.io) project (MIT licence). I rebranded it, made it installable and fully offline, and built the Android app, using AI-assisted ("vibe") coding.
 
 548+ private, offline tools for images, PDFs, data, code, files, audio/video, security and LaTeX. Everything runs on your own device. Nothing is uploaded, and it keeps working without internet.
 

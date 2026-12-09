@@ -24,7 +24,7 @@ test('M1.1 boots ToolBox offline with zero external requests and sandboxed playg
   expect(res?.status()).toBe(200);
   await expect(page.getByRole('heading', { name: 'ToolBox' })).toBeVisible();
   await expect(page.getByText('548+ Local Tools')).toBeVisible();
-  await expect(page.getByText('Personal ToolBox · by Aditya YS')).toBeVisible();
+  await expect(page.getByText('Personal ToolBox · customised by Aditya YS')).toBeVisible();
 
   await page.evaluate(async () => {
     if ('serviceWorker' in navigator) {
